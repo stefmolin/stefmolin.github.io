@@ -8,6 +8,13 @@ const LOCATIONS: Record<string, MapLocation> = {
     countryAlias: 'USA',
     countryCode: 'US',
   },
+  NEW_YORK: {
+    coordinates: [-74.006, 40.7128],
+    city: 'New York',
+    country: 'United States of America',
+    countryAlias: 'USA',
+    countryCode: 'US',
+  },
   PITTSBURGH: {
     coordinates: [-79.995888, 40.440624],
     city: 'Pittsburgh',

@@ -817,6 +817,17 @@ export const LIVE_EVENTS: (LivePresentation | LivePodcast)[] = [
     presentation: PRESENTATIONS.AST_WORKSHOP,
     date: '2026-11-06',
   },
+  {
+    event: {
+      name: 'PyLadiesCon',
+      location: LOCATIONS.NEW_YORK,
+      eventClass: 'conference',
+      virtual: true,
+      link: undefined,
+    },
+    presentation: PRESENTATIONS.PRE_COMMIT_WORKSHOP,
+    date: '2026-12-05',
+  },
 ];
 
 export const LIVE_PRESENTATIONS = LIVE_EVENTS.filter(
