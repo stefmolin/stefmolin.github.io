@@ -440,6 +440,23 @@ export const WORKSHOP_MAPPING: Record<string, WorkshopPage> = {
         location: 'PyCon Portugal 2026',
         rating: 5,
       },
+      {
+        text: 'Very clear and interesting presentation, examples, and exercises.',
+        author: 'Luca',
+        location: 'PyConES 2026',
+        rating: 5,
+      },
+      {
+        text: 'I learned a lot about AST. I liked how the code was presented with explanations',
+        location: 'PyConES 2026',
+        rating: 5,
+      },
+      {
+        text: 'Great work, interactive, fun exercises good pace',
+        author: 'Chris',
+        location: 'PyConES 2026',
+        rating: 5,
+      },
     ],
   },
 };
