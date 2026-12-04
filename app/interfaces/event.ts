@@ -38,6 +38,7 @@ export interface LivePresentation {
   presentation: Presentation;
   event: Event & { link?: string };
   date: string;
+  time?: string;
 }
 export interface LivePodcast {
   presentation: Presentation;

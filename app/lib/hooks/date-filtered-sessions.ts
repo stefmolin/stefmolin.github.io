@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import sortBy from 'lodash/sortBy';
 import { DateTime } from 'luxon';
 import { type LivePresentation, type LivePodcast } from '../../interfaces/event';
 
@@ -11,10 +12,13 @@ export const useFilteredSessions = (
 
   useEffect(() => {
     setFilteredSessions(
-      liveSessions.filter(({ date }) => {
-        const inPast = date < DateTime.now().toISODate();
-        return past ? inPast : !inPast;
-      }),
+      sortBy(
+        liveSessions.filter(({ date, time }) => {
+          const inPast = DateTime.fromISO(time ? `${date}T${time}` : date) < DateTime.now();
+          return past ? inPast : !inPast;
+        }),
+        [({ date, time }) => DateTime.fromISO(time ? `${date}T${time}` : date)],
+      ),
     );
   }, []);
 
