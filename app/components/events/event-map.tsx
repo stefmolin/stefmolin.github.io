@@ -24,7 +24,7 @@ export default function EventMap({
   const xsScreen = width && width < 464;
   const noDateColumn = width && width < 350;
   const locationToEvents = getConferenceEventMapAnnotations(
-    liveEvents.filter((x) => x.presentation.contentClass !== 'sprint'),
+    liveEvents.filter((x) => !['panel', 'sprint'].includes(x.presentation.contentClass)),
   );
   const linkClassName = 'text-slate-900 hover:underline hover:text-slate-600';
   const tableHeaderClassName = 'border-b border-slate-600 px-2 text-base';
