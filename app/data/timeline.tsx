@@ -285,7 +285,8 @@ const TIMELINE_EVENTS: TimelineEntryProps[] = LIVE_EVENTS.map((entry) => {
   if (event.eventClass === 'podcast') eventType = 'interview';
   else if (presentation.contentClass === 'book signing') eventType = 'book';
   else if (presentation.contentClass === 'sprint') eventType = 'code';
-  else eventType = 'presentation';
+  else if (['talk', 'workshop'].includes(presentation.contentClass)) eventType = 'presentation';
+  else eventType = presentation.contentClass;
 
   let eventName = event.name;
   if (event.eventClass === 'conference') eventName += ` ${date.slice(0, 4)}`;
@@ -326,6 +327,11 @@ const TIMELINE_EVENTS: TimelineEntryProps[] = LIVE_EVENTS.map((entry) => {
     return undefined;
   };
 
+  let description = eventName;
+  if (presentation.contentClass === 'panel') {
+    description = `${description} ${presentation.contentClass} (${presentation.subclass})`;
+  } else description = `${description} ${presentation.subclass ?? presentation.contentClass}`;
+
   return {
     date,
     time: entry['time'],
@@ -336,7 +342,7 @@ const TIMELINE_EVENTS: TimelineEntryProps[] = LIVE_EVENTS.map((entry) => {
         {presentation.title}
       </Link>
     ),
-    description: `${eventName} ${presentation.subclass ?? presentation.contentClass}`,
+    description,
     link: {
       linkClass: event.eventClass === 'podcast' ? 'external' : 'internal',
       resourceLink,

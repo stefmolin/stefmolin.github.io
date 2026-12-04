@@ -3,7 +3,7 @@ import type SEOImage from './seo-image';
 
 export default interface Talk {
   contentClass: 'talk';
-  subclass?: 'keynote' | 'lightning talk' | 'panel';
+  subclass?: 'keynote' | 'lightning talk';
   title: string;
   subtitle?: string;
   coverImage?: SEOImage;

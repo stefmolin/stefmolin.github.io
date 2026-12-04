@@ -1,5 +1,5 @@
 import { type TalkCard } from '../interfaces/talk';
-import { type Presentation } from '../interfaces/event';
+import { type TalkPresentation } from '../interfaces/event';
 import { HOME_URL } from './constants';
 import CONTENT_LINKS, { SEE_ALSO_LINKS } from './content-links';
 
@@ -97,7 +97,7 @@ export const TALK_CARD_MAPPING: Record<string, TalkCard> = {
 const TALK_CARDS: TalkCard[] = Object.values(TALK_CARD_MAPPING);
 export default TALK_CARDS;
 
-export const TALKS: Record<string, Presentation> = Object.entries(TALK_CARD_MAPPING).reduce(
+export const TALKS: Record<string, TalkPresentation> = Object.entries(TALK_CARD_MAPPING).reduce(
   (accum, [key, talkCard]) => ({
     ...accum,
     [key]: {

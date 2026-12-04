@@ -823,10 +823,29 @@ export const LIVE_EVENTS: (LivePresentation | LivePodcast)[] = [
       location: LOCATIONS.NEW_YORK,
       eventClass: 'conference',
       virtual: true,
-      link: undefined,
+      link: 'https://2026.conference.pyladies.com/',
     },
     presentation: PRESENTATIONS.PRE_COMMIT_WORKSHOP,
     date: '2026-12-05',
+    time: '16:00:00[America/New_York]',
+  },
+  {
+    event: {
+      name: 'PyLadiesCon',
+      location: LOCATIONS.NEW_YORK,
+      eventClass: 'conference',
+      virtual: true,
+      link: 'https://2026.conference.pyladies.com/',
+    },
+    presentation: {
+      contentClass: 'panel',
+      subclass: 'moderator',
+      title:
+        'Women, Representation, and the Future of Python: Opening the Path to Core Contributors',
+      link: 'https://2026.conference.pyladies.com/en/session/women-representation-and-the-future-of-python-opening-the-path-to-core-contribu/',
+    },
+    date: '2026-12-05',
+    time: '14:00:00[America/New_York]',
   },
 ];
 

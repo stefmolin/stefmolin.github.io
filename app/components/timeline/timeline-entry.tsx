@@ -16,6 +16,7 @@ import {
   faMicrophoneLines,
   faPersonChalkboard,
   faStar,
+  faUsers,
   IconDefinition,
 } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
@@ -29,6 +30,7 @@ const TIMELINE_EVENT_ICONS: Record<string, [IconDefinition, string]> = {
   code: [faCode, 'bg-slate-700 border-slate-700 text-white'],
   education: [faGraduationCap, 'bg-emerald-300 border-emerald-300 text-gray-700'],
   interview: [faMicrophoneLines, 'bg-orange-200 border-orange-200 text-gray-700'],
+  panel: [faUsers, 'bg-teal-500 border-teal-500 text-white'],
   presentation: [faPersonChalkboard, 'bg-blue-400 border-blue-400 text-white'],
   volunteer: [faHandHoldingHeart, 'bg-red-400 border-red-400 text-white'],
 };
@@ -93,7 +95,11 @@ const TimelineEntry = (props: TimelineEntryProps) => {
               <span className={iconSpanClassName}>
                 <FontAwesomeIcon icon={faClock} />
               </span>,
-              DateTime.fromISO(`${date}T${time}`).toFormat('h:mm a ZZZZ'),
+              eventType === 'interview' || where?.includes('virtual')
+                ? DateTime.fromISO(`${date}T${time}`, { setZone: true })
+                    .toLocal()
+                    .toFormat('h:mm a ZZZZ')
+                : DateTime.fromISO(`${date}T${time}`, { setZone: true }).toFormat('h:mm a ZZZZ'),
             ])}
           {where &&
             assembleLine([

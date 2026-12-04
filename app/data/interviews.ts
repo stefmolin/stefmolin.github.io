@@ -51,7 +51,7 @@ const INTERVIEWS: Interview[] = [
     format: 'podcast',
     host: 'Talk Python To Me',
     date: '2024-10-24',
-    time: '15:20:00-04:00',
+    time: '15:20:00[America/New_York]',
     description: {
       text: `Do you struggle to make sure your code is always correct before you check it in? What
       about your team members' code? That one person who never wants to run the linter? Tired of

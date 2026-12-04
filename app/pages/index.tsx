@@ -5,7 +5,7 @@ import {
   faCodePullRequest,
   faMapLocationDot,
   faMicrophoneLines,
-  faRss,
+  faUsers,
 } from '@fortawesome/free-solid-svg-icons';
 import { faBell, faCalendar, faNewspaper } from '@fortawesome/free-regular-svg-icons';
 import classNames from 'classnames';
@@ -53,6 +53,7 @@ const linkClassName = 'text-slate-600 underline hover:text-black';
 
 const upcomingSessionIcons: Record<Presentation['contentClass'], IconDefinition> = {
   'book signing': faBook,
+  panel: faUsers,
   podcast: faMicrophoneLines,
   sprint: faCodePullRequest,
   talk: faMicrophoneLines,
@@ -271,7 +272,8 @@ export default function Home({
                             <div className="flex flex-col sm:flex-row items-center justify-center gap-x-1 text-center">
                               <div className="whitespace-nowrap">
                                 <span className="pr-1">
-                                  {session.presentation.contentClass === 'podcast'
+                                  {session.presentation.contentClass === 'podcast' ||
+                                  (session as LivePresentation).event.virtual
                                     ? '🌎'
                                     : FLAGS[(session as LivePresentation).event.location.country]}
                                 </span>
@@ -288,9 +290,13 @@ export default function Home({
                               )}
                             </div>
                             <p className="whitespace-nowrap">
-                              <span className="pr-px">
+                              <span>
                                 <FontAwesomeIcon
                                   icon={upcomingSessionIcons[session.presentation.contentClass]}
+                                  className={classNames({
+                                    'pr-1.5': session.presentation.contentClass === 'panel',
+                                    'pr-px': session.presentation.contentClass !== 'panel',
+                                  })}
                                 />
                               </span>
                               {session.presentation.contentClass}
