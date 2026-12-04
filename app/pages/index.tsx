@@ -274,7 +274,7 @@ export default function Home({
                                 <span className="pr-1">
                                   {session.presentation.contentClass === 'podcast' ||
                                   (session as LivePresentation).event.virtual
-                                    ? '🌎'
+                                    ? '💻'
                                     : FLAGS[(session as LivePresentation).event.location.country]}
                                 </span>
                                 {session.event.name}

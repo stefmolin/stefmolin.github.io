@@ -64,7 +64,9 @@ export default function EventStatsGrid({
         .map(([key, value]) => ({ title: `${key}s`, value, link: linkMapping[key] })),
       {
         title: `${nextSession == null ? 'last event' : 'up next'}: ${(nextSession ?? latestSession).event.name}`,
-        value: FLAGS[(nextSession ?? latestSession).event.location.country],
+        value: (nextSession ?? latestSession).event.virtual
+          ? '💻'
+          : FLAGS[(nextSession ?? latestSession).event.location.country],
       },
       {
         title: 'countries visited',
