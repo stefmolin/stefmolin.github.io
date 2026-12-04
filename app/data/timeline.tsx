@@ -16,6 +16,16 @@ const COUNTRY_SHORTHAND = {
 
 const TIMELINE_ITEMS: TimelineEntryProps[] = [
   {
+    date: '2026-09-27',
+    eventType: 'code',
+    title: 'Data Morph v0.4.0 release',
+    link: {
+      linkClass: 'external',
+      resourceLink: `${GITHUB_PROFILE}/data-morph`,
+      text: 'View repository',
+    },
+  },
+  {
     date: '2026-05-18',
     eventType: 'code',
     title: 'First contribution to CPython merged',
@@ -26,11 +36,19 @@ const TIMELINE_ITEMS: TimelineEntryProps[] = [
     },
   },
   {
+    date: '2026-04-26',
+    eventType: 'code',
+    title: 'Docstringify v2.0.0 release',
+    link: {
+      linkClass: 'external',
+      resourceLink: `${GITHUB_PROFILE}/docstringify`,
+      text: 'View repository',
+    },
+  },
+  {
     date: '2025-05-20',
     eventType: 'code',
-    title: 'Docstringify 1.0.0 release',
-    description:
-      'Flag missing docstrings and, optionally, generate them from signatures and type annotations.',
+    title: 'Docstringify v1.0.0 release',
     link: {
       linkClass: 'external',
       resourceLink: `${GITHUB_PROFILE}/docstringify`,
