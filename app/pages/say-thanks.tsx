@@ -3,12 +3,11 @@ import { faComment } from '@fortawesome/free-regular-svg-icons';
 import {
   faBook,
   faCoffee,
-  faEnvelope,
+  // faEnvelope,
   faEnvelopeOpenText,
   faHandHoldingHeart,
   faHeart,
-  faMobileScreen,
-  faPaintBrush,
+  // faMobileScreen,
   faPen,
   faPodcast,
   faShare,
@@ -241,7 +240,7 @@ export default function SayThanks() {
                 </>,
               ]}
             />
-            <SectionSeparator className="my-10 sm:hidden" />
+            {/* <SectionSeparator className="my-10 sm:hidden" />
             <LinkSection
               title="Use my referral links"
               links={[
@@ -296,21 +295,8 @@ export default function SayThanks() {
                     if you are just getting started.
                   </span>
                 </>,
-                <>
-                  <FontAwesomeIcon icon={faPaintBrush} />
-                  <span>
-                    Make free AI art with{' '}
-                    <ExternalLink
-                      className={underlinedLinkClassName}
-                      href="https://creator.nightcafe.studio/?ru=2MN1aDPMECSkEmpzKUuMHvvxqlY2"
-                    >
-                      NightCafe Studio
-                    </ExternalLink>
-                    . All AI-generated art on my website was made with NightCafe.
-                  </span>
-                </>,
               ]}
-            />
+            /> */}
           </div>
           <SectionSeparator className="my-10 sm:hidden" />
           <div className="text-2xl md:text-5xl sm:mt-20 flex flex-col items-center justify-center text-center tracking-tight">
