@@ -1,14 +1,12 @@
-import { faGithub, faPython } from '@fortawesome/free-brands-svg-icons';
+import { faGithub } from '@fortawesome/free-brands-svg-icons';
 import { faComment } from '@fortawesome/free-regular-svg-icons';
 import {
-  faBook,
   faCoffee,
   // faEnvelope,
   faEnvelopeOpenText,
   faHandHoldingHeart,
   faHeart,
   // faMobileScreen,
-  faPen,
   faPodcast,
   faShare,
   faUserPlus,
@@ -29,6 +27,9 @@ import {
   TWITTER_PROFILE,
 } from '../data/constants';
 
+const SubHeader = ({ title }: { title: string }) => (
+  <h2 className="text-2xl text-center md:text-left">{title}</h2>
+);
 interface LinkSectionProps {
   title: string;
   links: React.ReactNode[];
@@ -36,7 +37,7 @@ interface LinkSectionProps {
 
 const LinkSection = ({ links, title }: LinkSectionProps) => (
   <div className="space-y-4">
-    <h2 className="text-2xl text-center md:text-left">{title}</h2>
+    <SubHeader title={title} />
     <ul className="md:pl-5 space-y-5 sm:space-y-2">
       {links.map((link, index) => (
         <li
@@ -75,6 +76,33 @@ export default function SayThanks() {
               that the content is appreciated helps motivate me to continue making it. If my content
               has helped you in any way, please consider helping me out.
             </p>
+            <div className="space-y-4">
+              <SubHeader title="Nominate me as a PSF Fellow" />
+              <p>
+                The <b>Python Software Foundation (PSF) Fellowship</b> relies on community
+                nominations. I am <b>not yet a PSF Fellow</b>, if my workshops, articles, books,
+                open source packages, or community work have made a positive impact on you or your
+                team, I would be honored if you considered nominating me.
+              </p>
+              <p>
+                Nominations can be submitted anytime following the{' '}
+                <ExternalLink
+                  className={underlinedLinkClassName}
+                  href="https://www.python.org/psf/fellows/"
+                >
+                  PSF Fellow Membership guidelines
+                </ExternalLink>{' '}
+                by emailing{' '}
+                <ExternalLink
+                  className={underlinedLinkClassName}
+                  href="mailto:psf-fellow@python.org"
+                >
+                  <em>psf-fellow@python.org</em>
+                </ExternalLink>{' '}
+                (please use <em>psf@stefaniemolin.com</em> as my contact email).
+              </p>
+            </div>
+            <SectionSeparator className="my-10 sm:hidden" />
             <LinkSection
               title="Show your support"
               links={[
@@ -112,49 +140,6 @@ export default function SayThanks() {
                       Buy me a coffee
                     </ExternalLink>
                     .
-                  </span>
-                </>,
-                <>
-                  <FontAwesomeIcon icon={faBook} />
-                  <span>
-                    <ExternalLink
-                      className={underlinedLinkClassName}
-                      href={AMAZON_LINKS.PANDAS_BOOK_2}
-                    >
-                      Buy my book
-                    </ExternalLink>
-                    .
-                  </span>
-                </>,
-              ]}
-            />
-            <SectionSeparator className="my-10 sm:hidden" />
-            <LinkSection
-              title="Nominate me for recognition"
-              links={[
-                <>
-                  <FontAwesomeIcon icon={faGithub} />
-                  <span>
-                    <ExternalLink
-                      className={underlinedLinkClassName}
-                      href="https://stars.github.com/nominate/"
-                    >
-                      Nominate me (@stefmolin)
-                    </ExternalLink>{' '}
-                    as a GitHub Star.
-                  </span>
-                </>,
-                <>
-                  <FontAwesomeIcon icon={faPython} className="sm:px-0.5 sm:mx-px" />
-                  <span>
-                    <ExternalLink
-                      className={underlinedLinkClassName}
-                      href="https://www.python.org/psf/fellows/"
-                    >
-                      Nominate me
-                    </ExternalLink>{' '}
-                    to be recognized as a Fellow of the Python Software Foundation. Please use{' '}
-                    <em>psf@stefaniemolin.com</em> as the email address.
                   </span>
                 </>,
               ]}
@@ -220,22 +205,6 @@ export default function SayThanks() {
                       Provide your feedback
                     </Link>{' '}
                     on a talk or workshop.
-                  </span>
-                </>,
-                <>
-                  <FontAwesomeIcon icon={faPen} />
-                  <span>
-                    <ExternalLink
-                      className={underlinedLinkClassName}
-                      href={AMAZON_LINKS.PANDAS_BOOK_2}
-                    >
-                      Write an Amazon review
-                    </ExternalLink>{' '}
-                    for one of my{' '}
-                    <Link className={underlinedLinkClassName} href="/books">
-                      books
-                    </Link>
-                    .
                   </span>
                 </>,
               ]}
