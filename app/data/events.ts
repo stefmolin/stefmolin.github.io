@@ -492,8 +492,9 @@ export const LIVE_EVENTS: (LivePresentation | LivePodcast)[] = [
       virtual: false,
       link: '/blog/travel/2024/transatlantic/',
     },
-    presentation: PRESENTATIONS.DATA_MORPH,
+    presentation: PRESENTATIONS.BOOK_SIGNING_PANDAS_2,
     date: '2024-10-29',
+    time: '14:30:00[America/Los_Angeles]',
   },
   {
     event: {
@@ -501,8 +502,9 @@ export const LIVE_EVENTS: (LivePresentation | LivePodcast)[] = [
       virtual: false,
       link: '/blog/travel/2024/transatlantic/',
     },
-    presentation: PRESENTATIONS.BOOK_SIGNING_PANDAS_2,
+    presentation: PRESENTATIONS.DATA_MORPH,
     date: '2024-10-29',
+    time: '15:30:00[America/Los_Angeles]',
   },
   {
     event: {
