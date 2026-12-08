@@ -14,7 +14,6 @@ import { CONFERENCE_IMAGES } from '../../data/photo-gallery';
 import { getEventsPerCountry } from '../../lib/events';
 import { useCompletedSessions, useNextSessions } from '../../lib/hooks/date-filtered-sessions';
 import { getImageLink } from '../../lib/images';
-import { LivePresentation } from '../../interfaces/event';
 
 const relatedContent = [
   CONTENT_LINKS.WORKSHOPS,
@@ -29,8 +28,10 @@ const relatedContent = [
 export default function Conferences() {
   const seoImage = CONTENT_LINKS.CONFERENCES.image;
   const pageTitle = 'Conferences';
-  const presentations = LIVE_PRESENTATIONS.filter((x) =>
-    ['keynote', 'talk', 'workshop'].includes(x.presentation.contentClass),
+  const presentations = LIVE_PRESENTATIONS.filter(
+    (x) =>
+      x.event.eventClass === 'conference' &&
+      ['talk', 'workshop'].includes(x.presentation.contentClass), // TODO: add panels in when they have a page
   );
   const presentationsGivenAlready = useCompletedSessions(presentations).length;
   const futureSessions = useNextSessions(presentations, true) as typeof presentations;

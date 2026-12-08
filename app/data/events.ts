@@ -691,7 +691,7 @@ export const LIVE_EVENTS: (LivePresentation | LivePodcast)[] = [
       location: LOCATIONS.SAO_PAULO,
       eventClass: 'conference',
       virtual: false,
-      link: '/blog/travel/2025/spain-and-brazil/',
+      link: undefined,
     },
     presentation: PRESENTATIONS.DATA_MORPH,
     date: '2025-10-25',
@@ -822,19 +822,7 @@ export const LIVE_EVENTS: (LivePresentation | LivePodcast)[] = [
       name: 'PyLadiesCon',
       location: LOCATIONS.NEW_YORK,
       eventClass: 'conference',
-      virtual: true,
-      link: 'https://2026.conference.pyladies.com/',
-    },
-    presentation: PRESENTATIONS.PRE_COMMIT_WORKSHOP,
-    date: '2026-12-05',
-    time: '16:00:00[America/New_York]',
-  },
-  {
-    event: {
-      name: 'PyLadiesCon',
-      location: LOCATIONS.NEW_YORK,
-      eventClass: 'conference',
-      virtual: true,
+      virtual: true, // TODO: it would be nice to swap out the flag for a globe in this case
       link: 'https://2026.conference.pyladies.com/',
     },
     presentation: {
@@ -846,6 +834,18 @@ export const LIVE_EVENTS: (LivePresentation | LivePodcast)[] = [
     },
     date: '2026-12-05',
     time: '14:00:00[America/New_York]',
+  },
+  {
+    event: {
+      name: 'PyLadiesCon',
+      location: LOCATIONS.NEW_YORK,
+      eventClass: 'conference',
+      virtual: true,
+      link: 'https://2026.conference.pyladies.com/',
+    },
+    presentation: PRESENTATIONS.PRE_COMMIT_WORKSHOP,
+    date: '2026-12-05',
+    time: '16:00:00[America/New_York]',
   },
 ];
 

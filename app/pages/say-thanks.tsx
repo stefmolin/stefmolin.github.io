@@ -20,6 +20,15 @@ import {
   LINKEDIN_PROFILE,
   TWITTER_PROFILE,
 } from '../data/constants';
+import { LIVE_EVENTS } from '../data/events';
+import { type LivePresentation } from '../interfaces/event';
+import {
+  getYearCounts,
+  getCountryCounts,
+  getContentClassCounts,
+  getConferenceCounts,
+} from '../lib/events';
+import { useCompletedSessions } from '../lib/hooks/date-filtered-sessions';
 
 const SubHeader = ({ title }: { title: string }) => (
   <h2 className="text-2xl text-center md:text-left">{title}</h2>
@@ -51,6 +60,14 @@ const LinkSection = ({ links, title }: LinkSectionProps) => (
 );
 
 export default function SayThanks() {
+  const pastSessions = useCompletedSessions(LIVE_EVENTS).filter(
+    (x) => x.event.eventClass === 'conference',
+  ) as LivePresentation[];
+  const { talk: totalTalks, workshop: totalWorkshops } = getContentClassCounts(pastSessions);
+  const totalPresentations = (totalTalks || 0) + (totalWorkshops || 0);
+
+  const totalCountries = Object.keys(getCountryCounts(pastSessions)).length;
+
   const underlinedLinkClassName =
     'py-px underline font-bold decoration-yellow-400 hover:text-slate-700';
   return (
@@ -74,9 +91,9 @@ export default function SayThanks() {
               <SubHeader title="Nominate me as a PSF Fellow" />
               <p>
                 The <b>Python Software Foundation (PSF) Fellowship</b> relies on community
-                nominations. I am <b>not yet a PSF Fellow</b>, and if my workshops, talks, articles,
-                books, open source packages, or community work have made a positive impact on you or
-                your team, I would be honored if you considered nominating me.
+                nominations. If my workshops, talks, articles, books, open source packages, or
+                community work have made a positive impact on you or your team, I would be honored
+                if you considered nominating me.
               </p>
               <p>
                 Nominations can be submitted anytime following the{' '}
@@ -99,10 +116,11 @@ export default function SayThanks() {
                 <ul className="list-disc space-y-2 mt-2 ml-5">
                   <li>
                     <b>Teaching and writing:</b> Developing and delivering free hands-on workshops,
-                    talks, keynotes, and technical articles since 2021, with 65 presentations (40
-                    hands-on workshops and 25 talks/keynotes) across 24 countries at Python events
-                    worldwide. Author of <em>Hands-On Data Analysis with Pandas</em> (1st and 2nd
-                    editions, translated into Korean and Simplified Chinese).
+                    talks, keynotes, and technical articles since 2021, with {totalPresentations}{' '}
+                    presentations ({totalWorkshops} hands-on workshops and {totalTalks}{' '}
+                    talks/keynotes) across {totalCountries} countries at Python events worldwide.
+                    Author of <em>Hands-On Data Analysis with Pandas</em> (1st and 2nd editions,
+                    translated into Korean and Simplified Chinese).
                   </li>
                   <li>
                     <b>Organizing and volunteering:</b> Conference proposal reviewer, program
