@@ -38,7 +38,9 @@ export default function EventStatsGrid({
     events: '/events/',
   };
 
-  const nonSprintSessions = sessions.filter((x) => x.presentation.contentClass !== 'sprint');
+  const nonSprintSessions = sessions.filter(
+    (x) => !['panel', 'sprint'].includes(x.presentation.contentClass),
+  ); // TODO: figure out a way to add these back (when they have pages)
   const nextSession = useNextSessions(nonSprintSessions)[0] as (typeof sessions)[0];
   const completedSessions = useCompletedSessions(nonSprintSessions) as typeof sessions;
   const latestSession = completedSessions.slice(-1)[0];
