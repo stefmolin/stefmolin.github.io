@@ -110,7 +110,19 @@ export default function SayThanks() {
                 >
                   <em>psf-fellow@python.org</em>
                 </ExternalLink>{' '}
-                (please use <em>psf@stefaniemolin.com</em> as my contact email).
+                (please use <em>psf@stefaniemolin.com</em> as my contact email). If you are a PSF
+                member, you can also confidentially propose me for a{' '}
+                <ExternalLink
+                  className={underlinedLinkClassName}
+                  href="https://www.python.org/community/awards/psf-awards/"
+                >
+                  PSF Community Service Award
+                </ExternalLink>{' '}
+                by emailing{' '}
+                <ExternalLink className={underlinedLinkClassName} href="mailto:psf@python.org">
+                  <em>psf@python.org</em>
+                </ExternalLink>
+                .
               </p>
               <CollapsibleSection prompt="Quick summary you can copy or adapt for the nomination">
                 <ul className="list-disc space-y-2 mt-2 ml-5">
