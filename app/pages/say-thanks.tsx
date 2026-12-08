@@ -1,14 +1,8 @@
 import { faGithub } from '@fortawesome/free-brands-svg-icons';
-import { faComment } from '@fortawesome/free-regular-svg-icons';
 import {
-  faCoffee,
-  // faEnvelope,
-  faEnvelopeOpenText,
   faHandHoldingHeart,
   faHeart,
-  // faMobileScreen,
   faPodcast,
-  faShare,
   faUserPlus,
 } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
@@ -18,9 +12,9 @@ import Link from 'next/link';
 import SectionSeparator from '../components/dividers/section-separator';
 import ExternalLink from '../components/links/external-link';
 import Layout from '../components/page-layout/layout';
+import CollapsibleSection from '../components/sections/collapsible-section';
 import Container from '../components/sections/container';
 import {
-  AMAZON_LINKS,
   BLUESKY_PROFILE,
   GITHUB_PROFILE,
   LINKEDIN_PROFILE,
@@ -31,13 +25,13 @@ const SubHeader = ({ title }: { title: string }) => (
   <h2 className="text-2xl text-center md:text-left">{title}</h2>
 );
 interface LinkSectionProps {
-  title: string;
+  title: React.ReactNode;
   links: React.ReactNode[];
 }
 
 const LinkSection = ({ links, title }: LinkSectionProps) => (
   <div className="space-y-4">
-    <SubHeader title={title} />
+    {title}
     <ul className="md:pl-5 space-y-5 sm:space-y-2">
       {links.map((link, index) => (
         <li
@@ -80,9 +74,9 @@ export default function SayThanks() {
               <SubHeader title="Nominate me as a PSF Fellow" />
               <p>
                 The <b>Python Software Foundation (PSF) Fellowship</b> relies on community
-                nominations. I am <b>not yet a PSF Fellow</b>, if my workshops, articles, books,
-                open source packages, or community work have made a positive impact on you or your
-                team, I would be honored if you considered nominating me.
+                nominations. I am <b>not yet a PSF Fellow</b>, and if my workshops, talks, articles,
+                books, open source packages, or community work have made a positive impact on you or
+                your team, I would be honored if you considered nominating me.
               </p>
               <p>
                 Nominations can be submitted anytime following the{' '}
@@ -101,19 +95,44 @@ export default function SayThanks() {
                 </ExternalLink>{' '}
                 (please use <em>psf@stefaniemolin.com</em> as my contact email).
               </p>
+              <CollapsibleSection prompt="Quick summary you can copy or adapt for the nomination">
+                <ul className="list-disc space-y-2 mt-2 ml-5">
+                  <li>
+                    <b>Teaching and writing:</b> Developing and delivering free hands-on workshops,
+                    talks, keynotes, and technical articles since 2021, with 65 presentations (40
+                    hands-on workshops and 25 talks/keynotes) across 24 countries at Python events
+                    worldwide. Author of <em>Hands-On Data Analysis with Pandas</em> (1st and 2nd
+                    editions, translated into Korean and Simplified Chinese).
+                  </li>
+                  <li>
+                    <b>Organizing and volunteering:</b> Conference proposal reviewer, program
+                    committee member (including 2024 PyCon Portugal team leader), and on-site
+                    volunteer across 9 Python conferences (12 roles since 2024), as well as an open
+                    source sprint mentor helping newcomers make their first contributions.
+                  </li>
+                  <li>
+                    <b>Code and documentation:</b> Core developer of <code>numpydoc</code> (and
+                    creator of its AST validator and pre-commit hook), creator/maintainer of
+                    teaching and utility packages and pre-commit hooks (<code>data-morph</code>,{' '}
+                    <code>docstringify</code>, <code>exif-stripper</code>, <code>ast-explore</code>
+                    ), and contributor across the scientific Python ecosystem.
+                  </li>
+                </ul>
+              </CollapsibleSection>
             </div>
             <SectionSeparator className="my-10 sm:hidden" />
             <LinkSection
-              title="Show your support"
+              title={<SubHeader title="Show your support" />}
               links={[
                 <>
                   <FontAwesomeIcon icon={faGithub} />
                   <span>
+                    Sponsor my open source work on{' '}
                     <ExternalLink
                       className={underlinedLinkClassName}
                       href="https://github.com/sponsors/stefmolin"
                     >
-                      Sponsor me on GitHub
+                      GitHub Sponsors
                     </ExternalLink>
                     .
                   </span>
@@ -121,18 +140,14 @@ export default function SayThanks() {
                 <>
                   <FontAwesomeIcon icon={faHandHoldingHeart} />
                   <span>
+                    Send a one-time <b>tip</b> on{' '}
                     <ExternalLink
                       className={underlinedLinkClassName}
                       href="https://ko-fi.com/stefaniemolin"
                     >
-                      Support me on Ko-fi
-                    </ExternalLink>
-                    .
-                  </span>
-                </>,
-                <>
-                  <FontAwesomeIcon icon={faCoffee} />
-                  <span>
+                      Ko-fi
+                    </ExternalLink>{' '}
+                    or{' '}
                     <ExternalLink
                       className={underlinedLinkClassName}
                       href="https://www.buymeacoffee.com/stefanie.molin"
@@ -146,12 +161,12 @@ export default function SayThanks() {
             />
             <SectionSeparator className="my-10 sm:hidden" />
             <LinkSection
-              title="Help me grow my audience"
+              title={<SubHeader title="Help me grow my audience" />}
               links={[
                 <>
                   <FontAwesomeIcon icon={faUserPlus} className="sm:pl-px sm:-pr-px" />
                   <span>
-                    <b>Follow me</b> on social media:{' '}
+                    <b>Follow & share:</b> Connect with me on{' '}
                     <ExternalLink className={underlinedLinkClassName} href={BLUESKY_PROFILE}>
                       Bluesky
                     </ExternalLink>
@@ -167,20 +182,9 @@ export default function SayThanks() {
                     <ExternalLink className={underlinedLinkClassName} href={TWITTER_PROFILE}>
                       X/Twitter
                     </ExternalLink>
-                    .
-                  </span>
-                </>,
-                <>
-                  <FontAwesomeIcon icon={faShare} />
-                  <span>
-                    <b>Share my content</b> with your friends, family, and colleagues.
-                  </span>
-                </>,
-                <>
-                  <FontAwesomeIcon icon={faEnvelopeOpenText} />
-                  <span>
+                    ; share my content with your friends, family, and colleagues; or{' '}
                     <Link className={underlinedLinkClassName} href="/newsletter">
-                      Sign up for my newsletter
+                      sign up for my newsletter
                     </Link>
                     .
                   </span>
@@ -189,83 +193,13 @@ export default function SayThanks() {
                   <FontAwesomeIcon icon={faPodcast} />
                   <span>
                     <Link className={underlinedLinkClassName} href="/contact">
-                      Invite me
+                      Invite me to speak
                     </Link>{' '}
-                    to be a guest on your podcast or speak at your{' '}
-                    <Link className={underlinedLinkClassName} href="/events">
-                      event
-                    </Link>
-                    .
-                  </span>
-                </>,
-                <>
-                  <FontAwesomeIcon icon={faComment} />
-                  <span>
-                    <Link className={underlinedLinkClassName} href="/feedback">
-                      Provide your feedback
-                    </Link>{' '}
-                    on a talk or workshop.
+                    at your event or be a guest on your podcast.
                   </span>
                 </>,
               ]}
             />
-            {/* <SectionSeparator className="my-10 sm:hidden" />
-            <LinkSection
-              title="Use my referral links"
-              links={[
-                <>
-                  <FontAwesomeIcon icon={faEnvelope} className="sm:pr-1" />
-                  <span>
-                    I use Fastmail as my email provider. It's easy to configure and focuses on
-                    privacy. Get 10% off your first year when you{' '}
-                    <ExternalLink
-                      className={underlinedLinkClassName}
-                      href="https://join.fastmail.com/1073c189"
-                    >
-                      sign up for Fastmail with my referral link
-                    </ExternalLink>
-                    .
-                  </span>
-                </>,
-                <>
-                  <FontAwesomeIcon icon={faMobileScreen} className="sm:px-1" />
-                  <span>
-                    Having reliable cell service when I travel is a must. I use{' '}
-                    <ExternalLink
-                      className={underlinedLinkClassName}
-                      href="https://g.co/fi/r/7K4887"
-                    >
-                      Google Fi Wireless
-                    </ExternalLink>
-                    . We both get a $20 credit when you sign up with code <b>7K4887</b>.
-                  </span>
-                </>,
-                <>
-                  <FontAwesomeIcon icon={faEnvelopeOpenText} className="sm:pr-px" />
-                  <span>
-                    My{' '}
-                    <Link className={underlinedLinkClassName} href="/newsletter">
-                      newsletter
-                    </Link>{' '}
-                    is powered by{' '}
-                    <ExternalLink
-                      className={underlinedLinkClassName}
-                      href="https://kit.com/?lmref=yvTxbA"
-                    >
-                      Kit
-                    </ExternalLink>
-                    . They also offer a{' '}
-                    <ExternalLink
-                      className={underlinedLinkClassName}
-                      href="https://app.kit.com/users/signup?plan=free-limited&lmref=yvTxbA"
-                    >
-                      free plan
-                    </ExternalLink>{' '}
-                    if you are just getting started.
-                  </span>
-                </>,
-              ]}
-            /> */}
           </div>
           <SectionSeparator className="my-10 sm:hidden" />
           <div className="text-2xl md:text-5xl sm:mt-20 flex flex-col items-center justify-center text-center tracking-tight">
