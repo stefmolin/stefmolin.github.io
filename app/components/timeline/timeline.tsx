@@ -1,5 +1,5 @@
 import Timeline, { type TimelineProps } from '@mui/lab/Timeline';
-import { Info } from 'luxon';
+import { DateTime, Info } from 'luxon';
 import TimelineEntry, { type TimelineEntryProps } from './timeline-entry';
 import TimelineLabel, { type TimelineLabelProps } from './timeline-label';
 
@@ -41,7 +41,16 @@ const VerticalTimeline = ({
   timelineItems
     .sort((a, b) => {
       const sign = ascending ? -1 : 1;
-      return (a.date > b.date ? -1 : 1) * sign;
+      return (
+        ((a.time
+          ? DateTime.fromISO(`${a.date}T${a.time}`, { setZone: true })
+          : DateTime.fromISO(a.date)) >
+        (b.time
+          ? DateTime.fromISO(`${b.date}T${b.time}`, { setZone: true })
+          : DateTime.fromISO(b.date))
+          ? -1
+          : 1) * sign
+      );
     })
     .forEach((item, index) => {
       if (showTimeSections) {

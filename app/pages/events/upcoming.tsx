@@ -30,7 +30,11 @@ export default function UpcomingEventsTimeline() {
           </p>
         </div>
       }
-      eventFilter={(item, today) => DateTime.fromISO(item.date) >= today}
+      eventFilter={(item, today) =>
+        (item.time
+          ? DateTime.fromISO(`${item.date}T${item.time}`, { setZone: true })
+          : DateTime.fromISO(item.date)) >= today
+      }
       timelineProps={{
         timelineItems: TIMELINE_ITEMS,
         ascending: true,
