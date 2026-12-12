@@ -251,10 +251,9 @@ export default function Home({
                                   italic: session.presentation.contentClass === 'book signing',
                                 },
                               )}
+                              title={session.presentation.title}
                             >
-                              <span title={session.presentation.title}>
-                                {session.presentation.title}
-                              </span>
+                              {session.presentation.title}
                             </h2>
                           </ResourceLink>
                           <div className="text-lg sm:text-xl text-center">
