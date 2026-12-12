@@ -28,14 +28,11 @@ const BookSummarySection = ({ book }: BookSummaryProps) => {
             <ExternalLink href={book.amazonLink} className="text-sm sm:text-base font-bold">
               <div className="flex flex-row items-center justify-center">
                 <FontAwesomeIcon icon={faAmazon} className="pr-1" size="sm" />
-                Buy on Amazon*
+                Buy on Amazon
               </div>
             </ExternalLink>
           </button>
         </div>
-        <small className="text-xs sm:text-sm sm:text-pretty -indent-1 pl-2">
-          *As an Amazon Associate, I earn from qualifying purchases at no cost to you.
-        </small>
       </div>
       <div className="sm:text-justify sm:text-pretty">
         <MarkdownSection>{book.description}</MarkdownSection>
