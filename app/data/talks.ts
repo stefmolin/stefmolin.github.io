@@ -206,10 +206,6 @@ export const TALK_MAPPING: Record<string, TalkPage> = {
         location: 'PyCon Japan 2024',
       },
     ],
-    recording: {
-      title: 'Recording from PyCon Australia 2024',
-      link: 'https://www.youtube.com/watch?v=GSSJDvltHt8',
-    },
   },
   AST_KEYNOTE: {
     talk: {
