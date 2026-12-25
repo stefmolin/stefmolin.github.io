@@ -1,19 +1,18 @@
+import type EducationalContent from './educational-content';
+import type RelatedContentLink from './related-content';
 import { type SeeAlso } from './related-content';
-import type SEOImage from './seo-image';
+import type Review from './review';
 
-export default interface Talk {
+export default interface Talk extends EducationalContent {
   contentClass: 'talk';
   subclass?: 'keynote' | 'lightning talk';
-  title: string;
-  subtitle?: string;
-  coverImage?: SEOImage;
-  duration: string;
-  description: string[];
+  format: 'practical guide' | 'story-driven' | 'walkthrough';
   slidesLink: string;
-  link: string;
 }
 
-export interface TalkCard {
+export interface TalkPage {
   talk: Talk;
+  relatedContent: RelatedContentLink[];
   seeAlso: SeeAlso;
+  reviews?: Review[];
 }

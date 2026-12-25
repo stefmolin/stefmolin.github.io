@@ -1,8 +1,8 @@
-import CONTENT_LINKS from '../data/content-links';
-import TALK_PAGES from '../data/talks';
-import PresentationListing from '../components/presentations/presentation-listing';
-import PresentationPreview from '../components/presentations/presentation-preview';
-import { type TalkCard } from '../interfaces/talk';
+import CONTENT_LINKS from '../../data/content-links';
+import TALK_PAGES from '../../data/talks';
+import PresentationListing from '../../components/presentations/presentation-listing';
+import PresentationPreview from '../../components/presentations/presentation-preview';
+import { type TalkPage } from '../../interfaces/talk';
 
 export default function Talks() {
   return (
@@ -11,10 +11,10 @@ export default function Talks() {
       description={
         'A complete listing of conference talks developed by Stefanie Molin with links to all materials.'
       }
-      generatePreview={({ talk, seeAlso }: TalkCard) => (
+      generatePreview={({ talk, seeAlso }: TalkPage) => (
         <PresentationPreview
           key={talk.title}
-          slug={talk.slidesLink}
+          slug={talk.repo}
           contentClass={talk.contentClass}
           title={talk.title}
           coverImage={talk.coverImage}

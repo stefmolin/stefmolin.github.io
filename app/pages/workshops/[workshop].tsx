@@ -51,7 +51,7 @@ export default function WorkshopPage({ workshopKey }: { workshopKey: string }) {
             {reviews != null ? (
               <ReviewsSection
                 reviews={reviews}
-                cardSize={reviews.map(({ text }) => text.length).some((x) => x > 150) ? 'sm' : 'xs'}
+                cardSize={reviews.map(({ text }) => text.length).some((x) => x > 120) ? 'sm' : 'xs'}
                 titleClassName={sectionHeaderClassName}
               />
             ) : null}

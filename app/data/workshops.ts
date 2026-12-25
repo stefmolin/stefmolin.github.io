@@ -41,6 +41,7 @@ export const WORKSHOP_MAPPING: Record<string, WorkshopPage> = {
       pandas along with the Matplotlib and Seaborn libraries for additional features. We will create
       a variety of visualizations that will help us better understand our data.`,
       },
+      level: 'beginner',
     },
     reviews: [
       {
@@ -154,6 +155,7 @@ export const WORKSHOP_MAPPING: Record<string, WorkshopPage> = {
         a few of the libraries in the HoloViz ecosystem to create interactive visualizations for
         exploring our data utilizing the Bokeh backend.`,
       },
+      level: 'intermediate',
     },
     reviews: [
       {
@@ -261,6 +263,7 @@ export const WORKSHOP_MAPPING: Record<string, WorkshopPage> = {
         everything up, we will discuss best practices for sharing, documenting, testing, and maintaining
         the codebase.`,
       },
+      level: 'intermediate',
     },
     reviews: [
       {
@@ -404,6 +407,7 @@ export const WORKSHOP_MAPPING: Record<string, WorkshopPage> = {
         capable of flagging unused imports, along with masked and missing names, by tracking context
         (*e.g.*, scope, times accessed, *etc.*) during traversal.`,
       },
+      level: 'advanced',
     },
     relatedContent: [
       CONTENT_LINKS.AST_KEYNOTE,

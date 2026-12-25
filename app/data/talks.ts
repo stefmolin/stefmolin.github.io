@@ -1,12 +1,14 @@
-import { type TalkCard } from '../interfaces/talk';
+import { type TalkPage } from '../interfaces/talk';
 import { type TalkPresentation } from '../interfaces/event';
 import { HOME_URL } from './constants';
 import CONTENT_LINKS, { SEE_ALSO_LINKS } from './content-links';
 
-export const TALK_CARD_MAPPING: Record<string, TalkCard> = {
+export const TALK_MAPPING: Record<string, TalkPage> = {
   DATA_MORPH: {
     talk: {
       contentClass: 'talk',
+      format: 'story-driven',
+      level: 'intermediate',
       title: 'Data Morph: A Cautionary Tale of Summary Statistics',
       coverImage: CONTENT_LINKS.DATA_MORPH_ARTICLE.image,
       description: [
@@ -25,16 +27,128 @@ export const TALK_CARD_MAPPING: Record<string, TalkCard> = {
       slidesLink: `${HOME_URL}/data-morph-talk/`,
       duration: '30 minutes',
       link: '/talks/#data-morph-a-cautionary-tale-of-summary-statistics',
+      repo: 'data-morph-a-cautionary-tale-of-summary-statistics',
     },
     seeAlso: {
       title: 'Data Morph: Moving Beyond the Datasaurus Dozen',
       slug: CONTENT_LINKS.DATA_MORPH_ARTICLE.link,
       contentClass: CONTENT_LINKS.DATA_MORPH_ARTICLE.contentClass,
     },
+    relatedContent: [
+      CONTENT_LINKS.DATA_MORPH_ARTICLE,
+      CONTENT_LINKS.EVENTS,
+      CONTENT_LINKS.INTERVIEWS,
+      CONTENT_LINKS.TRAVEL_BLOG,
+    ],
+    reviews: [
+      {
+        text: `[A] fun presentation about building a package for educational purposes and how
+        difficult it can be to reuse research code. It really spoke to my statistician's heart.`,
+        author: 'Magdalena',
+        source:
+          'https://www.linkedin.com/posts/magdalena-nowak-ds_pycon-pyconpl-python-activity-7237343895930458114-KyI_/',
+        location: 'PyCon Poland 2024',
+      },
+      {
+        text: `Best talk in PyCon 2025. Supercool demonstration, nice slides, clear speech and inspiring. Thank you!`,
+        author: 'Brynjar Morka Mæhlum',
+        location: 'PyCon Italia 2025',
+        rating: 5,
+      },
+      {
+        text: `Brava! I appreciated attending your presentation and the content.`,
+        author: 'Robin',
+        location: 'PyCon Italia 2025',
+        rating: 5,
+      },
+      {
+        text: `Important, useful, light, fun. What's not to like?`,
+        author: 'Tiago',
+        location: 'PyCon Portugal 2025',
+        rating: 5,
+      },
+      {
+        text: 'The examples showing how summary statistics can be misleading are amazing!',
+        author: 'Anže',
+        location: 'PyCon Portugal 2025',
+        rating: 5,
+      },
+      {
+        text: `It's a nice talk because it's “easy” to feel engaged because of the pictures and animations you're including.`,
+        location: 'PyCon Portugal 2025',
+        rating: 5,
+      },
+      {
+        text: `[I liked] the storytelling, the rhythm and tone, and of course, the content.`,
+        location: 'PyCon Portugal 2025',
+        rating: 5,
+      },
+      {
+        text: `I never heard about this tool before, so nice!`,
+        author: 'Rui',
+        location: 'PyCon Portugal 2025',
+        rating: 5,
+      },
+      {
+        text: `Good presentation structure and great visual aids in the slides. Also good speaking skills. A pleasure to listen to.`,
+        location: 'PyCon Portugal 2025',
+        rating: 5,
+      },
+      {
+        text: `I loved the walkthrough and the concept of the talk.`,
+        location: 'PyCon India 2025',
+        rating: 5,
+      },
+      {
+        text: `As someone who is a strong proponent of personal, fun projects, this was exactly in my alley! Great talk!`,
+        location: 'PyCon India 2025',
+        rating: 5,
+      },
+      {
+        text: `Great and stylish project (Data Morph)`,
+        author: 'P',
+        location: 'PyCon Greece 2026',
+        rating: 5,
+      },
+      {
+        text: `The speaker's energy was super! And the speech was really interesting!`,
+        location: 'PyCon Greece 2026',
+        rating: 5,
+      },
+      {
+        text: `Great rhythm while talking. Really enjoyed it!!!`,
+        location: 'PyCon Greece 2026',
+        rating: 5,
+      },
+      {
+        text: `Totally new topic for me and something I hadn't considered at all. Really enjoyed it and can't think of anything to improve it.`,
+        location: 'PyCon Greece 2026',
+        rating: 5,
+      },
+      {
+        text: `Amazing speech style, speech content and energy!`,
+        location: 'PyCon Greece 2026',
+        rating: 5,
+      },
+      {
+        text: `Thank you for the talk it was fantastic; I'm a senior in stats at Harvard and I can definitely see using this and contributing to it (will show to my professor)`,
+        location: 'ODSC West 2024',
+      },
+      {
+        text: 'I enjoyed your talk. I thought it was the most creative and innovative talk of the conference',
+        location: 'PyCon Poland 2024',
+      },
+      {
+        text: `I used to teach and I can definitely see the value in [Data Morph] as a teaching tool`,
+        location: 'PyCon Estonia 2024',
+      },
+    ],
   },
   GETTING_STARTED_IN_OPEN_SOURCE: {
     talk: {
       contentClass: 'talk',
+      format: 'practical guide',
+      level: 'all levels',
       title: 'Getting Started with Open Source Contributions',
       coverImage: {
         src: `${HOME_URL}/getting-started-with-open-source-talk/images/cover.jpeg`,
@@ -54,13 +168,42 @@ export const TALK_CARD_MAPPING: Record<string, TalkCard> = {
       slidesLink: `${HOME_URL}/getting-started-with-open-source-talk/`,
       duration: '30 minutes',
       link: '/talks/#getting-started-with-open-source-contributions',
+      repo: 'getting-started-with-open-source-contributions',
     },
     seeAlso: SEE_ALSO_LINKS.GET_STARTED_IN_OPEN_SOURCE_ARTICLE,
+    relatedContent: [
+      CONTENT_LINKS.OPEN_SOURCE_ARTICLES,
+      CONTENT_LINKS.EVENTS,
+      CONTENT_LINKS.INTERVIEWS,
+      CONTENT_LINKS.TRAVEL_BLOG,
+    ],
+    reviews: [
+      {
+        text: `Thank you for your talk on Open Source Contributions at PyCon Japan! It was easy to
+        follow and inspiring.`,
+        author: 'Haruka',
+        source:
+          'https://www.linkedin.com/feed/update/urn:li:activity:7239241217782272001?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7239241217782272001%2C7247336564479942656%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287247336564479942656%2Curn%3Ali%3Aactivity%3A7239241217782272001%29',
+        location: 'PyCon Japan 2024',
+      },
+      {
+        text: `Stefanie's talk was perfect for newcomers, and a good reminder for the rest of us.
+        [...] There are really a lot of great tips from Stefanie in this talk. [...] I've been in the
+        open source community for a long time, I forgot the beginner's mindset of how to get started
+        contributing to open source. From now on, if anyone asked me how to get started, I would
+        just tell them to watch Stefanie's talk.`,
+        author: 'Mariatta',
+        source: 'https://mariatta.ca/posts/pycascades-2026-recap/',
+        location: 'PyCascades 2026',
+      },
+    ],
   },
   AST_KEYNOTE: {
     talk: {
       contentClass: 'talk',
       subclass: 'keynote',
+      format: 'walkthrough',
+      level: 'advanced',
       title: 'Build Your Own (Simple) Static Code Analyzer',
       coverImage: {
         src: `${HOME_URL}/build-your-own-simple-static-code-analyzer-talk/media/traversal-animation.gif`,
@@ -85,19 +228,47 @@ export const TALK_CARD_MAPPING: Record<string, TalkCard> = {
       slidesLink: `${HOME_URL}/build-your-own-simple-static-code-analyzer-talk/`,
       duration: '55 minutes',
       link: '/talks/#build-your-own-(simple)-static-code-analyzer',
+      repo: 'build-your-own-(simple)-static-code-analyzer',
     },
     seeAlso: {
       title: 'Process, Analyze, and Transform Python Code with ASTs',
       slug: CONTENT_LINKS.AST_WORKSHOP.link,
       contentClass: CONTENT_LINKS.AST_WORKSHOP.contentClass,
     },
+    relatedContent: [
+      CONTENT_LINKS.AST_WORKSHOP,
+      CONTENT_LINKS.EVENTS,
+      CONTENT_LINKS.INTERVIEWS,
+      CONTENT_LINKS.TRAVEL_BLOG,
+    ],
+    reviews: [
+      {
+        text: `Clear, precise, good flow, good pace`,
+        location: 'PyCon Italia 2026',
+        rating: 5,
+      },
+      {
+        text: `I've modified a flake8 plugins before but didn't really understand it. Now I have a much better understanding, thank you!`,
+        location: 'PyCon Italia 2026',
+        rating: 5,
+      },
+      {
+        text: `I really enjoyed it and loved the session! You broke it down in a really clear way!`,
+        location: 'PyCon Italia 2026',
+      },
+      {
+        text: `Really cool talk! The topic was super interesting! It was interesting to discover out what you can do with AST.`,
+        author: 'Ava',
+        location: 'PyCon Italia 2026',
+      },
+    ],
   },
 };
 
-const TALK_CARDS: TalkCard[] = Object.values(TALK_CARD_MAPPING);
-export default TALK_CARDS;
+const TALK_PAGES: TalkPage[] = Object.values(TALK_MAPPING);
+export default TALK_PAGES;
 
-export const TALKS: Record<string, TalkPresentation> = Object.entries(TALK_CARD_MAPPING).reduce(
+export const TALKS: Record<string, TalkPresentation> = Object.entries(TALK_MAPPING).reduce(
   (accum, [key, talkCard]) => ({
     ...accum,
     [key]: {
@@ -107,5 +278,10 @@ export const TALKS: Record<string, TalkPresentation> = Object.entries(TALK_CARD_
       subclass: talkCard.talk.subclass,
     },
   }),
+  {},
+);
+
+export const TALK_PAGE_MAPPING: Record<string, TalkPage> = TALK_PAGES.reduce(
+  (accum, page) => ({ ...accum, [page.talk.repo]: page }), // TODO: swap repo for slug?
   {},
 );

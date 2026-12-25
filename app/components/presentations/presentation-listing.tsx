@@ -4,15 +4,15 @@ import { getImageLink } from '../../lib/images';
 import Layout from '../page-layout/layout';
 import Container from '../sections/container';
 import type SEOImage from '../../interfaces/seo-image';
-import { type TalkCard } from '../../interfaces/talk';
+import { type TalkPage } from '../../interfaces/talk';
 import { type WorkshopPage } from '../../interfaces/workshop';
 import EventMap from '../events/event-map';
 
 interface PresentationListingProps {
   contentClass: 'talk' | 'workshop';
   description: string;
-  generatePreview: (presentation: TalkCard | WorkshopPage) => React.ReactNode;
-  pages: (TalkCard | WorkshopPage)[];
+  generatePreview: (presentation: TalkPage | WorkshopPage) => React.ReactNode;
+  pages: (TalkPage | WorkshopPage)[];
   pageTitle: string;
   pageSubtitle: string;
   seoImage: SEOImage;

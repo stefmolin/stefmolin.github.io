@@ -17,11 +17,7 @@ export default function ResourceLink({
   ariaLabel,
   addTitle = false,
 }: ResourceLinkProps) {
-  if (
-    typeof resourceLink !== 'string' &&
-    ['keynote', 'talk'].includes(resourceLink.contentClass) &&
-    !resourceLink.slug.startsWith('/coming-soon')
-  ) {
+  if (linkClass === 'external' && typeof resourceLink !== 'string') {
     return (
       <ExternalLink
         className={className}

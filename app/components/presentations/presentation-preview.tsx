@@ -1,6 +1,6 @@
+import type EducationalContent from '../../interfaces/educational-content';
 import { type Presentation } from '../../interfaces/event';
 import { type SeeAlso } from '../../interfaces/related-content';
-import type Talk from '../../interfaces/talk';
 import RepoStats from '../repo-stats';
 import PreviewSection from '../sections/preview-section';
 import ResourceLink from '../links/resource-link';
@@ -15,9 +15,8 @@ export default function PresentationPreview({
   contentClass,
   seeAlso,
   repo,
-}: Omit<Talk, 'slidesLink' | 'contentClass' | 'link'> & {
+}: Omit<EducationalContent, 'link' | 'repo'> & {
   slug: string;
-  contentClass: Presentation['contentClass'];
   seeAlso?: SeeAlso;
   repo?: string;
 }) {
@@ -48,7 +47,7 @@ export default function PresentationPreview({
       description={description}
       duration={duration}
       id={title}
-      linkClass={contentClass !== 'workshop' ? 'external' : 'internal'}
+      linkClass="internal"
       resourceLink={{ contentClass, slug }}
       subtitle={subtitle}
       title={<h2 className="text-xl sm:text-2xl hover:underline">{title}</h2>}
