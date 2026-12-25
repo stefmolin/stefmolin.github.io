@@ -1,13 +1,13 @@
 ---
-title: "The Asia Tour"
+title: 'The Asia Tour'
 subtitle: "Highlights from presenting at this year's PyCon Taiwan and PyCon Japan."
-excerpt: "The Asia leg of my 2024 conference tour consisted of a talk and sprint at PyCon Taiwan in Kaohsiung City along with a talk at PyCon Japan in Tokyo."
-date: "2024-09-30T20:00:00.000-04:00"
+excerpt: 'The Asia leg of my 2024 conference tour consisted of a talk and sprint at PyCon Taiwan in Kaohsiung City along with a talk at PyCon Japan in Tokyo.'
+date: '2024-09-30T20:00:00.000-04:00'
 author: Stefanie Molin
-tags: ["conferences", "reflection", "travel"]
-assets: "/assets/blog/travel/2024/asia-tour"
+tags: ['conferences', 'reflection', 'travel']
+assets: '/assets/blog/travel/2024/asia-tour'
 ogImage:
-  url: "/post-assets/cover.jpg"
+  url: '/post-assets/cover.jpg'
   width: 1200
   height: 904
 ---
@@ -50,7 +50,7 @@ Before catching the high-speed train to the Kaohsiung City in the south the next
 
 ---
 
-For PyCon Taiwan, I was presenting [Data Morph: A Cautionary Tale of Summary Statistics](/talks/#data-morph-a-cautionary-tale-of-summary-statistics) on the first day and hosting a sprint for Data Morph on the final day. I was very cognizant of the fact that English levels would vary greatly, so I made a concerted effort to talk slower for this presentation. While I was afraid this would increase the number of *um*'s and related filler words, I forced myself to pause at those moments when I needed to remember my next point, and I think this was one of my best presentations of this talk for this reason.
+For PyCon Taiwan, I was presenting [Data Morph: A Cautionary Tale of Summary Statistics](/talks/data-morph-a-cautionary-tale-of-summary-statistics) on the first day and hosting a sprint for Data Morph on the final day. I was very cognizant of the fact that English levels would vary greatly, so I made a concerted effort to talk slower for this presentation. While I was afraid this would increase the number of *um*'s and related filler words, I forced myself to pause at those moments when I needed to remember my next point, and I think this was one of my best presentations of this talk for this reason.
 
 Afterwards, an attendee came up to me and introduced herself. She was a member of PyLadies Tokyo and told me that she really enjoyed the talk. She was one of several people I met there that were also attending PyCon Japan the following week. There was even an interesting talk from one of the PyCon Japan organizers about using Python to learn Japanese at PyCon Taiwan.
 
@@ -80,7 +80,7 @@ The next two days, I experienced a different side of Tokyo: I commuted on the su
 
 ---
 
-My presentation at PyCon Japan was in the afternoon on the final day. This time, I was presenting my talk [Getting Started with Open Source Contributions](/talks/#getting-started-with-open-source-contributions), and for the first time, I was instructed to wear a special speaker's T-shirt. Through discussions with others, I learned that, in general, there is a movement to encourage more open-source involvement in APAC, so I was very happy to be able to help with that initiative. The talk itself was very well-received with some people saying it was the best talk of the conference (which means even more this time because it was one of the last ones). One attendee also mentioned that he had read and recommended [my pandas book](/books/Hands-On-Data-Analysis-with-Pandas-2nd-edition/) to others.
+My presentation at PyCon Japan was in the afternoon on the final day. This time, I was presenting my talk [Getting Started with Open Source Contributions](/talks/getting-started-with-open-source-contributions), and for the first time, I was instructed to wear a special speaker's T-shirt. Through discussions with others, I learned that, in general, there is a movement to encourage more open-source involvement in APAC, so I was very happy to be able to help with that initiative. The talk itself was very well-received with some people saying it was the best talk of the conference (which means even more this time because it was one of the last ones). One attendee also mentioned that he had read and recommended [my pandas book](/books/Hands-On-Data-Analysis-with-Pandas-2nd-edition/) to others.
 
 During the conference, lunches were served in bento boxes and had good variety, but curry udon, conveyor-belt sushi, yakitori, and more were on my list of foods I wanted to have again (curated from my 2019 vacation to Japan), so I had to do some planning to fit it all in on this short trip. The biggest disappointment on the food side was that I never figured out where the Japanese sweets during the coffee breaks were served at the conference, and I'm told they were remarkably good 😢
 

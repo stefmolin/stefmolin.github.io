@@ -1,12 +1,13 @@
 ---
-title: "Becoming a Core Developer"
-subtitle: "My journey from numpydoc user to maintainer."
-excerpt: "Throughout your open source journey, you have no doubt been interacting with the core development team of the projects to which you have been contributing. Have you ever wondered how people become core developers of a project? In this post, I share my journey to becoming a core developer of numpydoc."
-date: "2025-11-02T11:50:00.000-05:00"
+title: 'Becoming a Core Developer'
+subtitle: 'My journey from numpydoc user to maintainer.'
+excerpt: 'Throughout your open source journey, you have no doubt been interacting with the core development team of the projects to which you have been contributing. Have you ever wondered how people become core developers of a project? In this post, I share my journey to becoming a core developer of numpydoc.'
+date: '2025-11-02T11:50:00.000-05:00'
 author: Stefanie Molin
-tags: ["open source", "open source contribution", "open source software", "pre-commit hooks", "Python"]
+tags:
+  ['open source', 'open source contribution', 'open source software', 'pre-commit hooks', 'Python']
 ogImage:
-  url: "https://images.unsplash.com/photo-1511632765486-a01980e01a18?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  url: 'https://images.unsplash.com/photo-1511632765486-a01980e01a18?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'
   width: 1200
   height: 800
 featured:
@@ -71,7 +72,7 @@ When I got back home, I researched `pre-commit`, and, at work, I built a numpydo
 
 ### Creating numpydoc's static code analysis functionality
 
-At the time, numpydoc used the `Validator` class to import the Python code for inspection. It provides properties to  access information about the object and its docstring (*e.g.*, signature parameters and file name), which are used during the docstring validation checks. While this worked fine for existing applications, I needed to analyze the code *without* running it in order to build a pre-commit hook for numpydoc. This process is called **static code analysis**.
+At the time, numpydoc used the `Validator` class to import the Python code for inspection. It provides properties to access information about the object and its docstring (*e.g.*, signature parameters and file name), which are used during the docstring validation checks. While this worked fine for existing applications, I needed to analyze the code *without* running it in order to build a pre-commit hook for numpydoc. This process is called **static code analysis**.
 
 I had no clue how to perform static code analysis at the time, yet alone in Python. Thankfully, Python has a great open source community, so I knew someone had definitely solved this problem before. That's when I realized I had been using some static code analysis tools already &ndash; `black` for one. How did `black` and other Python tools with pre-commit hook functionality do it? After poking around a few such codebases on GitHub, I had my answer: the `ast` module in the Python standard library.
 
@@ -121,7 +122,7 @@ Example of an `ast.NodeVisitor.visit()` method as implemented in the `DocstringV
 
 </figcaption>
 
-*If you are interested in learning more about ASTs, be sure to check out [my keynote at PyCon Lithuania 2025](/talks/#build-your-own-(simple)-static-code-analyzer).*
+*If you are interested in learning more about ASTs, be sure to check out [my keynote at PyCon Lithuania 2025](/talks/build-your-own-(simple)-static-code-analyzer).*
 
 ### The pre-commit hook
 

@@ -8,6 +8,4 @@ export default interface EducationalContent {
   coverImage: SEOImage;
   duration: string;
   description: string[];
-  link: string;
-  repo: string;
 }

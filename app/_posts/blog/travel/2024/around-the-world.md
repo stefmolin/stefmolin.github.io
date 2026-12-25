@@ -1,12 +1,12 @@
 ---
-title: "Around the World in 23 Days"
-excerpt: "Over the span of 23 days, I circumnavigated the globe, stepped foot on every hemisphere, and visited three new countries (bringing my total up to 43). I made this trip in order to present at three new conferences – Kiwi PyCon, PyCon Poland, and PyCon Estonia – which happened to be taking place over three consecutive weeks."
-date: "2024-09-09T18:00:00.000-04:00"
+title: 'Around the World in 23 Days'
+excerpt: 'Over the span of 23 days, I circumnavigated the globe, stepped foot on every hemisphere, and visited three new countries (bringing my total up to 43). I made this trip in order to present at three new conferences – Kiwi PyCon, PyCon Poland, and PyCon Estonia – which happened to be taking place over three consecutive weeks.'
+date: '2024-09-09T18:00:00.000-04:00'
 author: Stefanie Molin
-tags: ["conferences", "reflection", "travel", "updates"]
-assets: "/assets/blog/travel/2024/around-the-world"
+tags: ['conferences', 'reflection', 'travel', 'updates']
+assets: '/assets/blog/travel/2024/around-the-world'
 ogImage:
-  url: "/assets/blog/travel/travel-blog.jpg"
+  url: '/assets/blog/travel/travel-blog.jpg'
   width: 1152
   height: 896
 ---
@@ -41,7 +41,7 @@ Source: <a href="https://twitter.com/TechAtBloomberg/status/1827118630686826583"
 
 </figcaption>
 
-Kiwi PyCon began on Friday, and I presented my talk, [Data Morph: A Cautionary Tale of Summary Statistics](/talks/#data-morph-a-cautionary-tale-of-summary-statistics), on Saturday afternoon ([watch the recording here](https://youtu.be/1rAp9zbJmEo)). This was my first time presenting at conference in the Southern Hemisphere, and in the excitement, I was speaking a little faster than normal. However, I was keeping an eye on the time, so I was able to dial it back a bit and finish with three minutes for questions, which is typical for that talk.
+Kiwi PyCon began on Friday, and I presented my talk, [Data Morph: A Cautionary Tale of Summary Statistics](/talks/data-morph-a-cautionary-tale-of-summary-statistics), on Saturday afternoon ([watch the recording here](https://youtu.be/1rAp9zbJmEo)). This was my first time presenting at conference in the Southern Hemisphere, and in the excitement, I was speaking a little faster than normal. However, I was keeping an eye on the time, so I was able to dial it back a bit and finish with three minutes for questions, which is typical for that talk.
 
 No sooner did one of the attendees open his mouth to ask a question, than the fire alarm went off, and we had to evacuate the venue. I had walk out with the headset on, which made it possible for people with questions to ask them directly, but let me tell you it is *windy* in Wellington, especially by the harbor where we were, and coming from summer in the Northern Hemisphere, that did put a chill in me.<sup id="footnote-4"><a href="#footnotes">4</a></sup>
 
@@ -51,7 +51,7 @@ By the time we got back to the venue, the organizers wanted to start the next ta
 
 ---
 
-My favorite full-length talks from the event were (in no particular order) [Weaving algorithms: the threads that bind the python and textile communities](https://www.youtube.com/watch?v=0py74O38Ta8) by Kelsey Vavasour, [import rust](https://www.youtube.com/watch?v=0sp7P2cUoVQ) by Tim McNamara, and [Present like a pro](https://youtu.be/gPT23TUhYSQ)  by Katie McLaughlin. However, I think the lightning talks stole the show this time. It was an impressive lineup &ndash; one of the best I've ever seen. Here are my top picks:
+My favorite full-length talks from the event were (in no particular order) [Weaving algorithms: the threads that bind the python and textile communities](https://www.youtube.com/watch?v=0py74O38Ta8) by Kelsey Vavasour, [import rust](https://www.youtube.com/watch?v=0sp7P2cUoVQ) by Tim McNamara, and [Present like a pro](https://youtu.be/gPT23TUhYSQ) by Katie McLaughlin. However, I think the lightning talks stole the show this time. It was an impressive lineup &ndash; one of the best I've ever seen. Here are my top picks:
 
 - "[Metlink Dashboard from a Raspberry Pi Pico](https://www.youtube.com/watch?v=JDm2bY9EnRQ&list=PLBGl1tVyiWQQEAYWzVjbCr8Ndb5WdcrzF&index=24&t=1388s)" by Ryan Wilson showcased what he built during the conference using what he had learned there (including [reveal.js](https://revealjs.com/), for which he gave me a shoutout since I use it for my slides).
 - "[Why is [Utility Co]'s game offline?](https://www.youtube.com/watch?v=JDm2bY9EnRQ&list=PLBGl1tVyiWQQEAYWzVjbCr8Ndb5WdcrzF&index=24&t=1954s)" by Asher Foster, which featured a little curiosity-driven penetration testing of a web application.
@@ -117,8 +117,6 @@ While presenting though, I did notice a few things I needed to fix in the slides
 The next day, the lightning talks featured a meme ranker, which elicited many laughs, and an invisibility cloak from Harry Potter (unfortunately, the talk was in Polish, so I couldn't understand it, but I did see it in action). Later on, Pablo Galindo Salgado, delivered his rapid-fire keynote (if you've ever seen one of his talks, you know what I mean). During this talk someone (I won't name names), fell out of their seat<sup id="footnote-7"><a href="#footnotes">7</a></sup> &ndash; perhaps in shock when Pablo told us that the color pink doesn't exist because there is no pink wavelength. One of the questions from the audience at the end began by mentioning that Pablo's keynote was like listening to a video on 2x speed 😂
 
 Between the jet lag and the late night/early morning with back-to-back presentations, I was thankful that Gliwice wasn't a place for sightseeing<sup id="footnote-8"><a href="#footnotes">8</a></sup> &ndash; I needed to take it easy, after all, since this was only week two out of three. Instead, I went on a culinary exploration and tried a variety of Polish foods along with some Polish vodka. What surprised me most was how much soup there was: each day's conference lunch featured a soup, and restaurant menus had several soup options.
-
-
 
 ## 📍 Tallinn, Estonia 🇪🇪
 
@@ -201,7 +199,7 @@ This was probably my craziest itinerary to date, but I enjoyed it! Would I do th
 6. My hotel also had this misspelling on their menus, and I was beginning to wonder if that was just how it was spelled in New Zealand. I asked at the bakery, and they were thankful that I had pointed it because it was indeed wrong. <a href="#footnote-6">↩</a>
 7. Technically, this person fell trying to sit back into their seat after standing up. In falling, they kicked the TV that had Pablo's slides, which was on wheels and moved toward the front of the room. Pablo was unfazed, and no one seemed to have noticed what had happened except for me and someone I had met a few days earlier who was sitting next to me at the top of the auditorium. <a href="#footnote-7">↩</a>
 8. Several Polish attendees asked me (on separate occasions) why I would go to Gliwice on my first trip to Poland. My answer was simple: to spread knowledge 😊 <a href="#footnote-8">↩</a>
-9. See [Dannebrog: The flag that fell from the sky](https://denmark.dk/people-and-culture/dannebrog-800-years).  <a href="#footnote-9">↩</a>
+9. See [Dannebrog: The flag that fell from the sky](https://denmark.dk/people-and-culture/dannebrog-800-years). <a href="#footnote-9">↩</a>
 10. While I was in New Zealand, I learned that, back in the day, people used to get certificates for crossing the equator &ndash; I guess mine got lost in the mail. <a href="#footnote-10">↩</a>
 
 </small>

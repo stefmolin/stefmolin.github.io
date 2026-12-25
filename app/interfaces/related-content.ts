@@ -2,7 +2,7 @@ import type SEOImage from './seo-image';
 
 export default interface RelatedContentLink {
   link: string;
-  contentClass: 'article' | 'book' | 'page' | 'post' | 'workshop';
+  contentClass: 'article' | 'book' | 'page' | 'post' | 'talk' | 'workshop';
   image: SEOImage;
   title: string;
 }

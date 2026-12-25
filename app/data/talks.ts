@@ -26,8 +26,7 @@ export const TALK_MAPPING: Record<string, TalkPage> = {
       ],
       slidesLink: `${HOME_URL}/data-morph-talk/`,
       duration: '30 minutes',
-      link: '/talks/#data-morph-a-cautionary-tale-of-summary-statistics',
-      repo: 'data-morph-a-cautionary-tale-of-summary-statistics',
+      slug: 'data-morph-a-cautionary-tale-of-summary-statistics',
     },
     seeAlso: {
       title: 'Data Morph: Moving Beyond the Datasaurus Dozen',
@@ -167,8 +166,7 @@ export const TALK_MAPPING: Record<string, TalkPage> = {
       ],
       slidesLink: `${HOME_URL}/getting-started-with-open-source-talk/`,
       duration: '30 minutes',
-      link: '/talks/#getting-started-with-open-source-contributions',
-      repo: 'getting-started-with-open-source-contributions',
+      slug: 'getting-started-with-open-source-contributions',
     },
     seeAlso: SEE_ALSO_LINKS.GET_STARTED_IN_OPEN_SOURCE_ARTICLE,
     relatedContent: [
@@ -179,12 +177,11 @@ export const TALK_MAPPING: Record<string, TalkPage> = {
     ],
     reviews: [
       {
-        text: `Thank you for your talk on Open Source Contributions at PyCon Japan! It was easy to
-        follow and inspiring.`,
-        author: 'Haruka',
+        text: `It was one of the best talks I have attended in a long time 😎 Practical and insightful.`,
+        author: 'Johnny',
+        location: 'PyCon Italia 2024',
         source:
-          'https://www.linkedin.com/feed/update/urn:li:activity:7239241217782272001?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7239241217782272001%2C7247336564479942656%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287247336564479942656%2Curn%3Ali%3Aactivity%3A7239241217782272001%29',
-        location: 'PyCon Japan 2024',
+          'https://www.linkedin.com/posts/johnnybreen_pyconitalia-share-7200012412517761024-ykIo/',
       },
       {
         text: `Stefanie's talk was perfect for newcomers, and a good reminder for the rest of us.
@@ -196,7 +193,23 @@ export const TALK_MAPPING: Record<string, TalkPage> = {
         source: 'https://mariatta.ca/posts/pycascades-2026-recap/',
         location: 'PyCascades 2026',
       },
+      {
+        text: `Love the structure, 5 steps to evaluate a potential project, 5 steps for a task, etc[.] Also[,] the examples are very actionable. Can't wait to see if I can use your tips to find a way to start contributing to the projects I use daily. Also[,] the examples from your own work help to understand what you mean every step of the talk. Great talk!`,
+        location: 'PyCon France 2024',
+      },
+      {
+        text: `Thank you for your talk on Open Source Contributions at PyCon Japan! It was easy to
+        follow and inspiring.`,
+        author: 'Haruka',
+        source:
+          'https://www.linkedin.com/feed/update/urn:li:activity:7239241217782272001?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7239241217782272001%2C7247336564479942656%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287247336564479942656%2Curn%3Ali%3Aactivity%3A7239241217782272001%29',
+        location: 'PyCon Japan 2024',
+      },
     ],
+    recording: {
+      title: 'Recording from PyCon Australia 2024',
+      link: 'https://www.youtube.com/watch?v=GSSJDvltHt8',
+    },
   },
   AST_KEYNOTE: {
     talk: {
@@ -227,8 +240,7 @@ export const TALK_MAPPING: Record<string, TalkPage> = {
       ],
       slidesLink: `${HOME_URL}/build-your-own-simple-static-code-analyzer-talk/`,
       duration: '55 minutes',
-      link: '/talks/#build-your-own-(simple)-static-code-analyzer',
-      repo: 'build-your-own-(simple)-static-code-analyzer',
+      slug: 'build-your-own-(simple)-static-code-analyzer',
     },
     seeAlso: {
       title: 'Process, Analyze, and Transform Python Code with ASTs',
@@ -274,7 +286,7 @@ export const TALKS: Record<string, TalkPresentation> = Object.entries(TALK_MAPPI
     [key]: {
       contentClass: talkCard.talk.contentClass,
       title: talkCard.talk.title,
-      link: talkCard.talk.link,
+      link: `/talks/${talkCard.talk.slug}`,
       subclass: talkCard.talk.subclass,
     },
   }),
@@ -282,6 +294,6 @@ export const TALKS: Record<string, TalkPresentation> = Object.entries(TALK_MAPPI
 );
 
 export const TALK_PAGE_MAPPING: Record<string, TalkPage> = TALK_PAGES.reduce(
-  (accum, page) => ({ ...accum, [page.talk.repo]: page }), // TODO: swap repo for slug?
+  (accum, page) => ({ ...accum, [page.talk.slug]: page }),
   {},
 );

@@ -1,20 +1,20 @@
 ---
-title: "The Transatlantic Tour"
-subtitle: "Highlights from my penultimate trip of 2024."
-excerpt: "For my penultimate trip of 2024, I presented at conferences on both sides of the pond. First, I flew cross-country to San Francisco for a couple of days at ODSC West. From there, I headed to Strasbourg for my first PyCon France. Finally, I spent a week in London attending a training before heading home."
-date: "2024-11-11T20:26:00.000-05:00"
+title: 'The Transatlantic Tour'
+subtitle: 'Highlights from my penultimate trip of 2024.'
+excerpt: 'For my penultimate trip of 2024, I presented at conferences on both sides of the pond. First, I flew cross-country to San Francisco for a couple of days at ODSC West. From there, I headed to Strasbourg for my first PyCon France. Finally, I spent a week in London attending a training before heading home.'
+date: '2024-11-11T20:26:00.000-05:00'
 author: Stefanie Molin
-tags: ["conferences", "reflection", "travel"]
-assets: "/assets/blog/travel/2024/transatlantic-tour"
+tags: ['conferences', 'reflection', 'travel']
+assets: '/assets/blog/travel/2024/transatlantic-tour'
 ogImage:
-  url: "/post-assets/cover.jpg"
+  url: '/post-assets/cover.jpg'
   width: 1200
   height: 1004
 ---
 
-## 📍 San Francisco, USA  🇺🇸
+## 📍 San Francisco, USA 🇺🇸
 
-After being home for just a week (during which time I was a guest on the [Talk Python to Me](https://talkpython.fm/episodes/show/482/pre-commit-hooks-for-python-devs) live stream podcast), I was once again heading to the airport. My first stop was San Francisco to present my talk, [Data Morph: A Cautionary Tale of Summary Statistics](/talks/#data-morph-a-cautionary-tale-of-summary-statistics), and have a [book signing](/books/Hands-On-Data-Analysis-with-Pandas-2nd-edition/) at ODSC West. I arrived in San Francisco in the evening and went to bed right away &ndash; the stop after this would be Europe, so I figured it would be easier to stay closer to my home timezone than to try to adjust for just a couple of days.
+After being home for just a week (during which time I was a guest on the [Talk Python to Me](https://talkpython.fm/episodes/show/482/pre-commit-hooks-for-python-devs) live stream podcast), I was once again heading to the airport. My first stop was San Francisco to present my talk, [Data Morph: A Cautionary Tale of Summary Statistics](/talks/data-morph-a-cautionary-tale-of-summary-statistics), and have a [book signing](/books/Hands-On-Data-Analysis-with-Pandas-2nd-edition/) at ODSC West. I arrived in San Francisco in the evening and went to bed right away &ndash; the stop after this would be Europe, so I figured it would be easier to stay closer to my home timezone than to try to adjust for just a couple of days.
 
 I worked the following morning before heading over to the venue in the afternoon. The book signing was first. We were supposed to have ten books, but two of them walked out before the event somehow (this remains an unsolved mystery). The first person in line mentioned that he was a "big fan of my work" after asking what the title of the book was, which made me suspicious, so I called him on it and asked him what in particular he liked. I got a lackluster answer before he admitted that his students have mentioned to him that they find my work helpful.
 
@@ -72,10 +72,9 @@ My plan for the social event was to be in and out (get my *flammekueche*/*tarte 
 
 ---
 
-In the morning, I had my talk, [Getting Started with Open Source Contributions](/talks/#getting-started-with-open-source-contributions). While talking was quite tough, thankfully, my voice held out for the duration of my presentation. The feedback was very positive with one attendee writing, "Love the structure, 5 steps to evaluate a potential project, 5 steps for a task, etc[.] Also[,] the examples are very actionable. Can't wait to see if I can use your tips to find a way to start contributing to the projects I use daily. Also[,] the examples from your own work help to understand what you mean every step of the talk. Great talk!" ❤️
+In the morning, I had my talk, [Getting Started with Open Source Contributions](/talks/getting-started-with-open-source-contributions). While talking was quite tough, thankfully, my voice held out for the duration of my presentation. The feedback was very positive with one attendee writing, "Love the structure, 5 steps to evaluate a potential project, 5 steps for a task, etc[.] Also[,] the examples are very actionable. Can't wait to see if I can use your tips to find a way to start contributing to the projects I use daily. Also[,] the examples from your own work help to understand what you mean every step of the talk. Great talk!" ❤️
 
-Here's where my second error was with regards to the medicine. I figured I could get it after my morning talk, but it was Sunday, and everything was once again closed 😞 On the flip side, all of the museums were free on this day as it was the first Sunday of the month. I checked out the Alsatian Museum and the Historical Museum of the City of Strasbourg on the way back to the hotel as a way to warm up. I was also able to purchase some Alsatian wine to bring back, try a bretzel with herbs de provence on top, and get my token *crêpe* before heading to the train station. From Strasbourg, I took a train to Paris, and once there, I switched train stations to get the EuroStar to London.
-
+Here's where my second error was with regards to the medicine. I figured I could get it after my morning talk, but it was Sunday, and everything was once again closed 😞 On the flip side, all of the museums were free on this day as it was the first Sunday of the month. I checked out the Alsatian Museum and the Historical Museum of the City of Strasbourg on the way back to the hotel as a way to warm up. I was also able to purchase some Alsatian wine to bring back, try a bretzel with *herbes de Provence* on top, and get my token *crêpe* before heading to the train station. From Strasbourg, I took a train to Paris, and once there, I switched train stations to get the EuroStar to London.
 
 ## 📍 London, United Kingdom 🇬🇧
 
@@ -104,7 +103,6 @@ Clockwise from top left: double-decker bus passing in front of Big Ben in the Ci
 </figcaption>
 
 The morning of my flight home was Remembrance Day, and while that made getting to the airport challenging, it was interesting to see in the streets. I was looking forward to getting home so I could finally rest and finish recovering from my cold.
-
 
 <small id="footnotes">
 <hr />

@@ -8,6 +8,7 @@ export default interface Talk extends EducationalContent {
   subclass?: 'keynote' | 'lightning talk';
   format: 'practical guide' | 'story-driven' | 'walkthrough';
   slidesLink: string;
+  slug: string;
 }
 
 export interface TalkPage {

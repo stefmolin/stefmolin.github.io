@@ -12,7 +12,6 @@ export const WORKSHOP_MAPPING: Record<string, WorkshopPage> = {
         'An introductory training designed to provide initial hands-on experience with the pandas library.',
       repo: 'pandas-workshop',
       coverImage: CONTENT_LINKS.PANDAS_WORKSHOP.image,
-      link: CONTENT_LINKS.PANDAS_WORKSHOP.link,
       description: [
         `Working with data can be challenging: it often doesn't come in the best format for analysis,
       and understanding it well enough to extract insights requires both time and the skills to filter,
@@ -118,7 +117,6 @@ export const WORKSHOP_MAPPING: Record<string, WorkshopPage> = {
         'A workshop on creating static, animated, and interactive data visualizations in Python.',
       repo: 'python-data-viz-workshop',
       coverImage: CONTENT_LINKS.DATA_VIZ_WORKSHOP.image,
-      link: CONTENT_LINKS.DATA_VIZ_WORKSHOP.link,
       description: [
         `The human brain excels at finding patterns in visual representations, which is why data
       visualizations are essential to any analysis. Done right, they bridge the gap between those
@@ -234,7 +232,6 @@ export const WORKSHOP_MAPPING: Record<string, WorkshopPage> = {
       subtitle: 'A workshop on building and using pre-commit hooks to help maintain code quality.',
       repo: 'pre-commit-workshop',
       coverImage: CONTENT_LINKS.PRE_COMMIT_WORKSHOP.image,
-      link: CONTENT_LINKS.PRE_COMMIT_WORKSHOP.link,
       description: [
         `Maintaining code quality can be challenging, no matter the size of your project or number of
         contributors. Different team members may have different opinions on code styling and
@@ -378,7 +375,6 @@ export const WORKSHOP_MAPPING: Record<string, WorkshopPage> = {
       subtitle: 'A workshop on using abstract syntax trees (ASTs) in Python.',
       repo: 'ast-workshop',
       coverImage: CONTENT_LINKS.AST_WORKSHOP.image,
-      link: CONTENT_LINKS.AST_WORKSHOP.link,
       description: [
         `You've likely used a tool like \`black\`, \`flake8\`, or \`ruff\` to lint or format your code,
         or a tool like \`sphinx\` to document it, but you probably do not know how they accomplish
@@ -474,7 +470,7 @@ export const WORKSHOPS: Record<string, Presentation> = Object.entries(WORKSHOP_M
     [key]: {
       contentClass: workshopPage.workshop.contentClass,
       title: workshopPage.workshop.title,
-      link: workshopPage.workshop.link,
+      link: `/workshops/${workshopPage.workshop.repo}`,
     },
   }),
   {},

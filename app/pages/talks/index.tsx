@@ -14,7 +14,7 @@ export default function Talks() {
       generatePreview={({ talk, seeAlso }: TalkPage) => (
         <PresentationPreview
           key={talk.title}
-          slug={talk.repo}
+          slug={talk.slug}
           contentClass={talk.contentClass}
           title={talk.title}
           coverImage={talk.coverImage}

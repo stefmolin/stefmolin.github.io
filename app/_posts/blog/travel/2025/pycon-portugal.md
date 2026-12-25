@@ -1,13 +1,13 @@
 ---
-title: "PyCon Portugal 2025 🇵🇹"
+title: 'PyCon Portugal 2025 🇵🇹'
 subtitle: "Highlights from presenting at this year's conference in Cascais."
-excerpt: "The fourth edition of PyCon Portugal was in Cascais, and, just like last year, I was one of the volunteers that helped organize the conference program. In addition to unexpectedly presenting a talk in addition to my workshop, I also learned how to make pastel de nata."
-date: "2025-07-27T21:00:00.000-04:00"
+excerpt: 'The fourth edition of PyCon Portugal was in Cascais, and, just like last year, I was one of the volunteers that helped organize the conference program. In addition to unexpectedly presenting a talk in addition to my workshop, I also learned how to make pastel de nata.'
+date: '2025-07-27T21:00:00.000-04:00'
 author: Stefanie Molin
-tags: ["conferences", "reflection", "travel"]
-assets: "/assets/blog/travel/2025/pycon-portugal"
+tags: ['conferences', 'reflection', 'travel']
+assets: '/assets/blog/travel/2025/pycon-portugal'
 ogImage:
-  url: "/post-assets/cover.jpg"
+  url: '/post-assets/cover.jpg'
   width: 1200
   height: 904
 ---
@@ -58,7 +58,7 @@ That evening several of us went out to drinks, where I was again asked why I spe
 
 ---
 
-The second day of talks was also not without shuffling and excitement. I made sure I was early for Pablo Galindo Salgado's keynote. However, the room was nearly empty, so in hindsight, I would have been better just arriving on time 😉 After the first coffee break, I presented "[Data Morph: A Cautionary Tale of Summary Statistics](/talks/#data-morph-a-cautionary-tale-of-summary-statistics)," which was very well received; one attendee who wrote, "The examples showing how summary statistics can be misleading are amazing!" Later on, Pablo ended up also giving a talk to fill in for someone during which the venue lost power from the heat.
+The second day of talks was also not without shuffling and excitement. I made sure I was early for Pablo Galindo Salgado's keynote. However, the room was nearly empty, so in hindsight, I would have been better just arriving on time 😉 After the first coffee break, I presented "[Data Morph: A Cautionary Tale of Summary Statistics](/talks/data-morph-a-cautionary-tale-of-summary-statistics)," which was very well received; one attendee who wrote, "The examples showing how summary statistics can be misleading are amazing!" Later on, Pablo ended up also giving a talk to fill in for someone during which the venue lost power from the heat.
 
 Despite the conference ending on the following day, we had a closing session since not everyone attends the tutorial day; here, I was invited to the front with the other volunteers for a round of applause 😊 before we headed over to the social event. I made a point to introduce myself to Pablo because despite having presented at several of the same conferences and working at the same company (on opposite sides of the globe), we had never actually met 😅
 

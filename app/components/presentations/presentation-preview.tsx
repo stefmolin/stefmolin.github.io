@@ -1,5 +1,4 @@
 import type EducationalContent from '../../interfaces/educational-content';
-import { type Presentation } from '../../interfaces/event';
 import { type SeeAlso } from '../../interfaces/related-content';
 import RepoStats from '../repo-stats';
 import PreviewSection from '../sections/preview-section';
@@ -15,7 +14,7 @@ export default function PresentationPreview({
   contentClass,
   seeAlso,
   repo,
-}: Omit<EducationalContent, 'link' | 'repo'> & {
+}: Omit<EducationalContent, 'level'> & {
   slug: string;
   seeAlso?: SeeAlso;
   repo?: string;

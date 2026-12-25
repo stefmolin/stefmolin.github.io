@@ -1,9 +1,8 @@
+import type EducationalContent from './educational-content';
 import type RelatedContentLink from './related-content';
 import type Review from './review';
-import type Talk from './talk';
 
-export default interface Workshop
-  extends Required<Omit<Talk, 'slidesLink' | 'contentClass' | 'subclass'>> {
+export default interface Workshop extends Required<EducationalContent> {
   contentClass: 'workshop';
   outline: Record<string, string>;
   repo: string;

@@ -244,7 +244,7 @@ const CONTENT_LINKS: Record<string, RelatedContentLink> = {
     title: 'Upcoming Events',
   },
   AST_KEYNOTE: {
-    link: '/talks#build-your-own-(simple)-static-code-analyzer',
+    link: '/talks/build-your-own-(simple)-static-code-analyzer',
     contentClass: 'page',
     image: {
       src: 'https://stefaniemolin.com/build-your-own-simple-static-code-analyzer-talk/media/traversal-animation.gif',

@@ -1,13 +1,13 @@
 ---
-title: "PyCon Italia 2025 🇮🇹"
+title: 'PyCon Italia 2025 🇮🇹'
 subtitle: "Highlights from presenting at this year's event in Bologna."
 excerpt: "This year's PyCon Italia was in Bologna, the capital of the Emilia-Romagna region. In addition to presenting a talk, I got to enjoy spectacular food and company and get a taste of Modena and Ravenna (two nearby cities in Emilia-Romagna)."
-date: "2025-06-02T08:04:00.000-04:00"
+date: '2025-06-02T08:04:00.000-04:00'
 author: Stefanie Molin
-tags: ["conferences", "reflection", "travel"]
-assets: "/assets/blog/travel/2025/pycon-italia"
+tags: ['conferences', 'reflection', 'travel']
+assets: '/assets/blog/travel/2025/pycon-italia'
 ogImage:
-  url: "/post-assets/cover.jpg"
+  url: '/post-assets/cover.jpg'
   width: 1200
   height: 800
 ---
@@ -50,7 +50,7 @@ Dinner was late (normal on Italian time) with a group of coworkers at a Roman re
 
 ---
 
-My talk, "[Data Morph: A Cautionary Tale of Summary Statistics](/talks/#data-morph-a-cautionary-tale-of-summary-statistics)," was the next day right before lunch, and my alarm cooperated, so I had plenty of time. Some of the questions I got at the end were about things I was working on or had recently explored, so I got to give people a preview of that, which was nice. After lunch, I saw my favorite talk of the event: "Hello Bug, My Old Friend" by Patrick Deutschmann. In the evening, the conference had organized a walking tour of Bologna, which was enjoyable as I had mainly just wandered around with a list of sites to see last year.
+My talk, "[Data Morph: A Cautionary Tale of Summary Statistics](/talks/data-morph-a-cautionary-tale-of-summary-statistics)," was the next day right before lunch, and my alarm cooperated, so I had plenty of time. Some of the questions I got at the end were about things I was working on or had recently explored, so I got to give people a preview of that, which was nice. After lunch, I saw my favorite talk of the event: "Hello Bug, My Old Friend" by Patrick Deutschmann. In the evening, the conference had organized a walking tour of Bologna, which was enjoyable as I had mainly just wandered around with a list of sites to see last year.
 
 A coworker and I were quite hungry before the walking tour, so we grabbed a gelato<sup id="footnote-4"><a href="#footnotes">4</a></sup> nearby to hold us over until dinner afterward. Once the tour concluded, we went to a nearby restaurant called, Le Moline, which I will admit I picked partially because of the name, but mainly because I wanted to try *tortellini in brodo* (in broth), which is a popular Bolognese dish. Since we were a large group, there were lots of other things to try, including *tortelloni* and several types of Italian cured meats and *tigelle* (small, thin, round bread that you can slice in half and put the meats in), which I already knew from last year that I was a fan of, especially with *mortadella*. And of course, we had some local red wine for the table, and, (not my doing) one of every dessert they had, which had become a running joke at this point.
 

@@ -20,7 +20,7 @@ Source: [PyCon Italia](https://twitter.com/pyconit/status/1726873258123784352)
 
 </figcaption>
 
-PyCon Italia holds a special place in my heart. Back in 2022, PyCon Italia was the first international conference to accept one of my proposals. This May marked my third year presenting at the event, which was once again in Florence. However, there was a big difference this time: instead of presenting a workshop, I delivered a [talk](/talks/#getting-started-with-open-source-contributions) based on my article [5 Ways to Get Started in Open Source](/articles/open-source/5-ways-to-get-started-in-open-source/).
+PyCon Italia holds a special place in my heart. Back in 2022, PyCon Italia was the first international conference to accept one of my proposals. This May marked my third year presenting at the event, which was once again in Florence. However, there was a big difference this time: instead of presenting a workshop, I delivered a [talk](/talks/getting-started-with-open-source-contributions) based on my article [5 Ways to Get Started in Open Source](/articles/open-source/5-ways-to-get-started-in-open-source/).
 
 Since I had never given that talk before, I had been a little concerned with my timings in the days leading up to the event. I was trying to figure out the right balance of personal stories and guidance for my 30-minute slot, and I had dry runs anywhere from 20 minutes to 40 minutes, which I needed to tighten up.
 
@@ -52,7 +52,7 @@ It wasn't the most spectacular sunset I've seen there, but I did get a consolati
 
 <figcaption>
 
-Italian singer [Aiello](<https://en.wikipedia.org/wiki/Aiello_(singer)>) performing on the Radio Kiss Kiss stage at the [Pitti Pizza & Friends](https://www.destinationflorence.com/en/details/8471-pitti-pizza--friends---piazzale-michelangelo-florence-calendars) event. Source: Stefanie Molin.
+Italian singer [Aiello]https://en.wikipedia.org/wiki/Aiello_(singer)) performing on the Radio Kiss Kiss stage at the [Pitti Pizza & Friends](https://www.destinationflorence.com/en/details/8471-pitti-pizza--friends---piazzale-michelangelo-florence-calendars) event. Source: Stefanie Molin.
 
 </figcaption>
 

@@ -96,7 +96,7 @@ The engaged audience for my morning keynote at PyCon Lithuania. Source: PyCon Li
 
 </figcaption>
 
-Despite being so technical, only a handful of people left, and it wasn't until near the end. My timing was good when it counted, and I had time to answer some questions from the audience. After the final applause, one of the conference organizers brought a copy of [my book](/books/Hands-On-Data-Analysis-with-Pandas-2nd-edition/) to sign for one of their giveaways. Overall, I was elated with how it went (much better than I could have imagined) and how engaged everyone was, and I can now call myself a keynote speaker! [The keynote](/talks#build-your-own-(simple)-static-code-analyzer) is now available on [YouTube](https://www.youtube.com/watch?v=mBKs4rxDufs).
+Despite being so technical, only a handful of people left, and it wasn't until near the end. My timing was good when it counted, and I had time to answer some questions from the audience. After the final applause, one of the conference organizers brought a copy of [my book](/books/Hands-On-Data-Analysis-with-Pandas-2nd-edition/) to sign for one of their giveaways. Overall, I was elated with how it went (much better than I could have imagined) and how engaged everyone was, and I can now call myself a keynote speaker! [The keynote](/talks/build-your-own-(simple)-static-code-analyzer) is now available on [YouTube](https://www.youtube.com/watch?v=mBKs4rxDufs).
 
 ![Stefanie Molin delivering the Data Day keynote at PyCon Lithuania 2025](/assets/events/conferences/pycon-lt-2025-keynote-1.jpg)
 

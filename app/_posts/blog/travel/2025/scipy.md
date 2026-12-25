@@ -1,20 +1,20 @@
 ---
-title: "SciPy 2025 🇺🇸"
+title: 'SciPy 2025 🇺🇸'
 subtitle: "Highlights from presenting at this year's conference in Tacoma."
-excerpt: "After PyCon Italia in May, I had the full month of June at home. I used this time without any travel to update two of my workshops for the SciPy conference. For the first time ever, I would be presenting two workshops at a single conference &ndash; both of which were four hours long."
-date: "2025-07-14T23:00:00.000-04:00"
+excerpt: 'After PyCon Italia in May, I had the full month of June at home. I used this time without any travel to update two of my workshops for the SciPy conference. For the first time ever, I would be presenting two workshops at a single conference &ndash; both of which were four hours long.'
+date: '2025-07-14T23:00:00.000-04:00'
 author: Stefanie Molin
-tags: ["conferences", "reflection", "travel", "updates"]
-assets: "/assets/blog/travel/2025/scipy"
+tags: ['conferences', 'reflection', 'travel', 'updates']
+assets: '/assets/blog/travel/2025/scipy'
 ogImage:
-  url: "/post-assets/mount-rainier.jpg"
+  url: '/post-assets/mount-rainier.jpg'
   width: 2000
   height: 1506
 ---
 
 After [PyCon Italia](/blog/travel/2025/pycon-italia) in May, I had the full month of June at home. I used this time without any travel to update two of my workshops for the SciPy conference. For the first time ever, I would be presenting two workshops at a single conference &ndash; both of which were four hours long: "[(Pre-)Commit to Better Code](/workshops/pre-commit-workshop/)," which I presented at [PyCon US](/blog/travel/2025/boston-pittsburgh) in May, and "[Introduction to Data Analysis Using Pandas](/workshops/pandas-workshop/)," which I hadn't presented [since 2024](/blog/travel/2024/pycon-portugal).
 
-I typically update my workshops once a year, but due to some personal matters in the beginning of the year and preparing [my keynote](/talks/#build-your-own-(simple)-static-code-analyzer) for [PyCon Lithuania](/blog/travel/2025/baltics) in April, I hadn't gotten around to updating my pandas workshop for 2025. Additionally, I had several `uv` users in my PyCon US workshop on pre-commit that I wasn't able to fully support, so I wanted to do an additional update for that workshop, even though it had already had its yearly update. As the month of June flew by, I made numerous improvements to the workshops and my processes for maintaining them that will make my life easier in the years to come. Before I knew it though, it was time to board the plane to Seattle for SciPy in nearby Tacoma.
+I typically update my workshops once a year, but due to some personal matters in the beginning of the year and preparing [my keynote](/talks/build-your-own-(simple)-static-code-analyzer) for [PyCon Lithuania](/blog/travel/2025/baltics) in April, I hadn't gotten around to updating my pandas workshop for 2025. Additionally, I had several `uv` users in my PyCon US workshop on pre-commit that I wasn't able to fully support, so I wanted to do an additional update for that workshop, even though it had already had its yearly update. As the month of June flew by, I made numerous improvements to the workshops and my processes for maintaining them that will make my life easier in the years to come. Before I knew it though, it was time to board the plane to Seattle for SciPy in nearby Tacoma.
 
 ---
 

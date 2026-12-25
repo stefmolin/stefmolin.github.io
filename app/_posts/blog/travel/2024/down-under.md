@@ -1,13 +1,13 @@
 ---
-title: "Fiji, New Zealand, and Australia"
-subtitle: "Highlights from my first PyCon Australia, followed by a three-week vacation exploring Oceania."
-excerpt: "For my final trip of 2024, I spent a month on the opposite side of the globe in Oceania, visiting Fiji, New Zealand, and Australia, in addition to giving multiple presentations at my first PyCon Australia."
-date: "2024-12-17T09:00:00.000-05:00"
+title: 'Fiji, New Zealand, and Australia'
+subtitle: 'Highlights from my first PyCon Australia, followed by a three-week vacation exploring Oceania.'
+excerpt: 'For my final trip of 2024, I spent a month on the opposite side of the globe in Oceania, visiting Fiji, New Zealand, and Australia, in addition to giving multiple presentations at my first PyCon Australia.'
+date: '2024-12-17T09:00:00.000-05:00'
 author: Stefanie Molin
-tags: ["conferences", "reflection", "travel"]
-assets: "/assets/blog/travel/2024/down-under"
+tags: ['conferences', 'reflection', 'travel']
+assets: '/assets/blog/travel/2024/down-under'
 ogImage:
-  url: "/assets/blog/travel/travel-blog.jpg"
+  url: '/assets/blog/travel/travel-blog.jpg'
   width: 1152
   height: 896
 ---
@@ -30,11 +30,11 @@ The first day of the conference (November 22nd), I headed to the venue a few hou
 
 I ordered a flat white and sat in the almost-blinding sunlight. While I was there a conference attendee came up to me and said he really liked my article on [setting up pre-commit hooks](/articles/devx/pre-commit/setup-guide/). That was probably the first such encounter in my life, and it put a huge smile on my face. Halfway around the world people were engaging with my content 😁
 
-As part of the scientific Python track at this year's event, I was presenting my talk "[Data Morph: A Cautionary Tale of Summary Statistics](/talks/#data-morph-a-cautionary-tale-of-summary-statistics)." The feedback from the audience was great, with one person later sending me an idea for an alternative implementation of the algorithm, which is the part of the original research that I haven't touched. One person gave me four out of five stars because they didn't like the slide transition animations that [reveal.js](https://revealjs.com/) does &ndash; if that's all they didn't like, I'll count it as a win 😂
+As part of the scientific Python track at this year's event, I was presenting my talk "[Data Morph: A Cautionary Tale of Summary Statistics](/talks/data-morph-a-cautionary-tale-of-summary-statistics)." The feedback from the audience was great, with one person later sending me an idea for an alternative implementation of the algorithm, which is the part of the original research that I haven't touched. One person gave me four out of five stars because they didn't like the slide transition animations that [reveal.js](https://revealjs.com/) does &ndash; if that's all they didn't like, I'll count it as a win 😂
 
 Afterward, I knew I couldn't stay in that dark room, if I wanted to get over my jet lag, so I went to check out the other tracks and chat with the organizers. It turned out that I had met one of the scientific Python track organizers last year at EuroSciPy in my [pandas workshop](/workshops/pandas-workshop/), but I didn't remember 🙈 Once the rest of the talks wrapped up, I grabbed drinks with some of the organizers and attendees. There, I met an expatriate from the US who was now living in Melbourne, and the topic of burgers came up. I can usually count on one hand the number of burgers I consume in a year, but after hearing about how Australians do burgers (with beet, pineapple, egg, onion, and bacon on it), I actually wanted one. It was easily the best burger I've eaten in my life 😋
 
-The next day, I checked out the Melbourne Museum and prepared for my second talk of the conference the following day. I had submitted my talk "[Getting Started with Open Source Contributions](/talks/#getting-started-with-open-source-contributions)" for the main conference, but it was waitlisted, and they now needed me to fill in for a last-minute cancellation 💪 That evening, I had the tide-to-table meal with wine pairing at the restaurant in my hotel, [Allegro](https://www.westinmelbournedining.com.au/allegro-restaurant), which I would 100% recommend, if you are a fellow seafood lover.
+The next day, I checked out the Melbourne Museum and prepared for my second talk of the conference the following day. I had submitted my talk "[Getting Started with Open Source Contributions](/talks/getting-started-with-open-source-contributions)" for the main conference, but it was waitlisted, and they now needed me to fill in for a last-minute cancellation 💪 That evening, I had the tide-to-table meal with wine pairing at the restaurant in my hotel, [Allegro](https://www.westinmelbournedining.com.au/allegro-restaurant), which I would 100% recommend, if you are a fellow seafood lover.
 
 ---
 
@@ -201,7 +201,7 @@ As I completed the last of my 2024 travels, I reflected on all of the amazing ex
 <small id="footnotes">
 <hr />
 
-1. I particularly enjoyed the talks "[Why I'm Colouring My Bookcase](https://youtu.be/JwM6DNdWRJU?feature=shared&t=989)" and "[18-ish cursed* animal facts](https://youtu.be/JwM6DNdWRJU?feature=shared&t=1555)." <a href="#footnote-1">↩</a>
+1. I particularly enjoyed the talks "[Why I'm Colouring My Bookcase](https://youtu.be/JwM6DNdWRJU?feature=shared&t=989)" and "[18-ish cursed\* animal facts](https://youtu.be/JwM6DNdWRJU?feature=shared&t=1555)." <a href="#footnote-1">↩</a>
 2. I had tried them before, but my mom hadn't. I was also keen to try a Tim Tam slam. <a href="#footnote-2">↩</a>
 3. We took the scenic railway up to Kuranda and then the Skyrail Rainforest Cableway back &ndash; both of which I would recommend, if you have the time. <a href="#footnote-3">↩</a>
 4. One bizarre thing we learned about Melbourne is that [70,000 trees have email addresses](https://www.abc.net.au/news/2018-12-12/people-are-emailing-trees/10468964). It was intended for people to report on their conditions, but people end up sending all kinds of emails to the trees, and they get responses. <a href="#footnote-4">↩</a>

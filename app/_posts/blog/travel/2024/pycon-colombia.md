@@ -1,12 +1,12 @@
 ---
-title: "PyCon Colombia 2024 🇨🇴"
+title: 'PyCon Colombia 2024 🇨🇴'
 subtitle: "Highlights from presenting at this year's event in Medellín."
 excerpt: "My first time presenting in South America was a resounding success. In addition to giving a talk in the largest room I've presented in to date, I also delivered a workshop in one of the classrooms at the EAFIT university in Medellín – all a part of PyCon Colombia 2024."
-date: "2024-06-10T23:55:00.000-04:00"
+date: '2024-06-10T23:55:00.000-04:00'
 author: Stefanie Molin
-tags: ["conferences", "reflection", "travel"]
+tags: ['conferences', 'reflection', 'travel']
 ogImage:
-  url: "https://pbs.twimg.com/media/GPgLSXNXIAAbTku?format=jpg&name=large"
+  url: 'https://pbs.twimg.com/media/GPgLSXNXIAAbTku?format=jpg&name=large'
   width: 1344
   height: 768
 ---
@@ -21,7 +21,7 @@ Source: [PyCon Colombia](https://twitter.com/pyconcolombia/status/17940538847191
 
 Greetings from the friendly skies! I'm writing this from the plane on my way back from [PyCon Colombia](https://2024.pycon.co/) (my first conference in South America 😀), which was held in Medellín this year. Getting there required a stop in Panama, but thankfully my travel was largely uneventful. I made it to my hotel around midnight and went right to sleep because I was presenting the next day.
 
-I needed to work through the flow of my talk, [Data Morph: A Cautionary Tale of Summary Statistics](/talks/#data-morph-a-cautionary-tale-of-summary-statistics), after adding some new slides in the middle (special thanks to a conference friend for sharing some relevant research!). Somehow I had forgotten (read: procrastinated 🙃) about doing this until the last possible moment, which was during the talk right before mine (and before lunch).
+I needed to work through the flow of my talk, [Data Morph: A Cautionary Tale of Summary Statistics](/talks/data-morph-a-cautionary-tale-of-summary-statistics), after adding some new slides in the middle (special thanks to a conference friend for sharing some relevant research!). Somehow I had forgotten (read: procrastinated 🙃) about doing this until the last possible moment, which was during the talk right before mine (and before lunch).
 
 I decided to review my slides in the room so I could also get a feel for the stage before going on. Little did I know, someone planning to attend my talk was getting a peek at my slides over my shoulder. It turned out she was speaking right after me and came for the day from Bogotá. We made fast friends and took pictures of each other presenting.
 
