@@ -849,6 +849,28 @@ export const LIVE_EVENTS: (LivePresentation | LivePodcast)[] = [
     date: '2026-12-05',
     time: '16:00:00[America/New_York]',
   },
+  {
+    event: {
+      name: 'PyCon Slovakia',
+      location: LOCATIONS.BRATISLAVA,
+      eventClass: 'conference',
+      virtual: false,
+      link: undefined,
+    },
+    presentation: PRESENTATIONS.DATA_MORPH,
+    date: '2027-03-12',
+  },
+  {
+    event: {
+      name: 'PyCon Slovakia',
+      location: LOCATIONS.BRATISLAVA,
+      eventClass: 'conference',
+      virtual: false,
+      link: undefined,
+    },
+    presentation: PRESENTATIONS.PRE_COMMIT_WORKSHOP,
+    date: '2027-03-13',
+  },
 ];
 
 export const LIVE_PRESENTATIONS = LIVE_EVENTS.filter(

@@ -1,6 +1,12 @@
 import type MapLocation from '../interfaces/map-location';
 
 const LOCATIONS: Record<string, MapLocation> = {
+  BRATISLAVA: {
+    coordinates: [17.107748, 48.148598],
+    city: 'Bratislava',
+    country: 'Slovakia',
+    countryCode: 'SK',
+  },
   BOSTON: {
     coordinates: [-71.08365893164562, 42.34821109879717],
     city: 'Boston',

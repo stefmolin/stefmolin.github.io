@@ -43,6 +43,7 @@ export const FLAGS = {
   'New Zealand': '🇳🇿',
   Poland: '🇵🇱',
   Portugal: '🇵🇹',
+  Slovakia: '🇸🇰',
   Spain: '🇪🇸',
   Switzerland: '🇨🇭',
   Taiwan: '🇹🇼',
